@@ -1,0 +1,6 @@
+enum EstatCita {
+    PENDENTDECONFIRMAR,
+    CONFRIMADA,
+    CANCELADA,
+    COMPLETADA
+}
