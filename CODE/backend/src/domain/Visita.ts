@@ -1,6 +1,6 @@
 import { Activitat } from "./Activitat";
 
-export abstract class Visita {
+export class Visita {
 
     private id: number;
     private name: string;

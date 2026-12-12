@@ -1,6 +1,6 @@
-enum EstatCita {
+export enum EstatCita {
     PENDENTDECONFIRMAR,
-    CONFRIMADA,
+    CONFIRMADA,
     CANCELADA,
     COMPLETADA
 }

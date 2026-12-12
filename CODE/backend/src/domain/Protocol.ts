@@ -1,7 +1,7 @@
 import { Pacient } from "./Pacient";
 import { Visita } from "./Visita";
 
-export abstract class Protocol {
+export class Protocol {
 
     private codi: number;
     private name: string;

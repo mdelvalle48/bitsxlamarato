@@ -1,4 +1,5 @@
 import { TipusRecurs } from "./TipusRecurs";
+import { TipusActivitat } from "./TipusActivitats";
 
 export class Activitat {
 

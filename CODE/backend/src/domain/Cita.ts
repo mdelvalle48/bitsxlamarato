@@ -4,6 +4,7 @@ import { TipusRecurs } from "./TipusRecurs";
 import { Activitat } from "./Activitat";
 import { Visita } from "./Visita";
 import { Recurs } from "./Recurs";
+import { EstatCita } from "./EstatCita";
 
 type Hora = {
     hora: number;
@@ -20,7 +21,7 @@ type DataHora = {
     hora: Hora;
 };
 
-export abstract class Cita {
+export class Cita {
 
     private id: number;
     private pacient: Pacient;
