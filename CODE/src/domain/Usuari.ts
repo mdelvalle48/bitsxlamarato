@@ -1,4 +1,4 @@
-export abstract class Unusari {
+export abstract class Usuari {
 
     protected readonly id: number;
     protected name: string;
