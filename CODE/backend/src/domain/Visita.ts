@@ -6,12 +6,16 @@ export abstract class Visita {
     private name: string;
     private descripcio: string;
     private activitatsAssociades: Activitat [];
+    private diaMin: number;
+    private diaMax: number;
 
-    constructor(id: number, name: string, descripcio: string, activitatsAssociades: Activitat []){
+    constructor(id: number, name: string, descripcio: string, activitatsAssociades: Activitat [], diaMin: number, diaMax: number){
         this.id = id;
         this.name = name;
         this.descripcio = descripcio;
         this.activitatsAssociades = activitatsAssociades;
+        this.diaMin = diaMin;
+        this.diaMax = diaMax;
     }
 
     //getters i setters

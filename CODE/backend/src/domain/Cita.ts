@@ -1,8 +1,9 @@
 import { Pacient } from "./Pacient";
 import { Especialista } from "./Especialista";
-import { Eina } from "./Eina";
+import { TipusRecurs } from "./TipusRecurs";
 import { Activitat } from "./Activitat";
 import { Visita } from "./Visita";
+import { Recurs } from "./Recurs";
 
 type Hora = {
     hora: number;
@@ -26,20 +27,20 @@ export abstract class Cita {
     private especialista: Especialista;
     private activitat: Activitat;
     private visita: Visita;
-    private eina: Eina;
-    private dataHoraInici: DataHora;
-    private durada: number;
+    private recursos: Recurs [];
+    private dataHoraInici: Date;
     private estat: EstatCita;
 
-    constructor(id: number, pacient: Pacient, especialista: Especialista, activitat: Activitat, visita: Visita, eina: Eina, dataHoraInici: DataHora, durada: number, estat: EstatCita){
+    constructor(id: number, pacient: Pacient, especialista: Especialista, activitat: Activitat,
+        visita: Visita, recursos: Recurs [], dataHoraInici: Date, estat: EstatCita){
+
         this.id = id;
         this.pacient = pacient;
         this.especialista = especialista;
         this.activitat = activitat;
         this.visita = visita;
-        this.estat = estat
-        this.eina = eina;
+        this.estat = estat;
+        this.recursos = recursos;
         this.dataHoraInici = dataHoraInici;
-        this.durada = durada;
     }
 }
