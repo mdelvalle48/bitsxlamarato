@@ -9,13 +9,7 @@ export class Protocol {
     private pacient: Pacient;
     private visitas: Visita[];
 
-    constructor(
-        id: number,
-        name: string,
-        durada: number,
-        pacient: Pacient,
-        visitas: Visita[] = []
-    ) {
+    constructor(id: number, name: string, durada: number, pacient: Pacient, visitas: Visita[] = []) {
         this.codi = id;
         this.name = name;
         this.durada = durada;

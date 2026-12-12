@@ -10,10 +10,10 @@ export class Activitat {
     private descansPosterior: number;
     private tipus: TipusActivitat;
     private recursosNecessaris: TipusRecurs [];
-    private obligatori: boolean;
+    private diesEsperaResultats: number;
 
     constructor(id: number, name: string, descripcio: string, durada: number, descansPosterior: number,
-        tipus:TipusActivitat, recursosNecessaris: TipusRecurs [], obligatori: boolean){
+        tipus:TipusActivitat, recursosNecessaris: TipusRecurs [], diesEsperaResultats: number){
 
         this.id = id;
         this.name = name;
@@ -22,7 +22,7 @@ export class Activitat {
         this.descansPosterior = descansPosterior;
         this.tipus = tipus;
         this.recursosNecessaris = recursosNecessaris;
-        this.obligatori = obligatori;
+        this.diesEsperaResultats = diesEsperaResultats;
     }
 
     //getters i setters

@@ -23,9 +23,9 @@ type DataHora = {
 
 export class Cita {
 
-    private id: number;
+    private readonly id: number;
     private pacient: Pacient;
-    private especialista: Especialista;
+    private especialista: Especialista | null; //potser no cal un especialista sino una persona implicita del recurs
     private activitat: Activitat;
     private visita: Visita;
     private recursos: Recurs [];
@@ -44,4 +44,43 @@ export class Cita {
         this.recursos = recursos;
         this.dataHoraInici = dataHoraInici;
     }
+
+        //potser han de private
+    public getId(): number {
+        return this.id;
+    }
+
+    public getPacient(): Pacient {
+        return this.pacient;
+    }
+
+    public getEspecialista(): Especialista | null {
+        return this.especialista;
+    }
+
+    public getActivitat(): Activitat {
+        return this.activitat;
+    }
+
+    public getVisita(): Visita {
+        return this.visita;
+    }
+
+    public getRecursos(): Recurs[] {
+        return this.recursos;
+    }
+
+    public getDataHoraInici(): Date {
+        return this.dataHoraInici;
+    }
+
+    public getEstat(): EstatCita {
+        return this.estat;
+    }
+
+    setEstat(estat: EstatCita): void{
+        this.estat = estat;
+    }
+
+
 }

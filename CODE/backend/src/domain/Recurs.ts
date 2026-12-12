@@ -15,6 +15,14 @@ export class Recurs {
 
     }
 
+    public getId(): string {
+        return this.id;
+    }
+
+    public getName(): string {
+        return this.name;
+    }
+
     public getTipus(): TipusRecurs {
         return this.tipus;
     }

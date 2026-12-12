@@ -6,6 +6,7 @@ export class Visita {
     private name: string;
     private descripcio: string;
     private activitatsAssociades: Activitat [];
+    private requisits: Requisits [];
     private diaMin: number;
     private diaMax: number;
 

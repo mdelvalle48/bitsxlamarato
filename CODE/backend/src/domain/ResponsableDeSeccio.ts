@@ -1,6 +1,7 @@
 import { Usuari } from "./Usuari";
 import { Especialista } from "./Especialista";
 import { Recurs } from "./Recurs";
+import { TipusActivitat } from "./TipusActivitats";
 
 export class ResponsableDeSeccio extends Usuari {
 
