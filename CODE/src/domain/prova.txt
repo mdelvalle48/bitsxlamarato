@@ -1,3 +1,5 @@
 carpeta amb els usuaris, rols, persones,... q tindran differents permisos
 
 hola
+
+adios
