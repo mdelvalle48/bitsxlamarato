@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Nunito } from 'next/font/google'
+import { RoleProvider } from '@/components/role-provider'
 import './globals.css'
 
 const _nunito = Nunito({ subsets: ['latin'] })
@@ -23,7 +24,7 @@ export default function RootLayout({
   return (
     <html lang="es" className="bg-background">
       <body className="antialiased">
-        {children}
+        <RoleProvider>{children}</RoleProvider>
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>

@@ -39,7 +39,7 @@ rm -rf "$OUT_DIR"
   --target ES2022 \
   --module commonjs \
   --outDir "$OUT_DIR" \
-  "$ROOT_DIR/backend/src/disponibilitat/demoServer.ts"
+  "$ROOT_DIR/backend/src/server.ts"
 
 SERVER_PID=""
 cleanup() {
@@ -52,7 +52,7 @@ cleanup() {
 trap cleanup EXIT INT TERM
 
 cd "$ROOT_DIR"
-PORT="$PORT" node "$OUT_DIR/disponibilitat/demoServer.js" &
+PORT="$PORT" node "$OUT_DIR/server.js" &
 SERVER_PID=$!
 
 URL="http://localhost:$PORT"
