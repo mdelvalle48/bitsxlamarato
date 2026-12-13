@@ -13,7 +13,7 @@ function dt(hora: number, minut: number = 0, dia: number = 15): Date {
 
 function crearPacient(id: number, nom: string): Pacient {
     const protocol = new Protocol(1, "Protocol Base", 30);
-    return new Pacient(id, nom, `${nom.toLowerCase()}@test.cat`, `H-${id}`, protocol);
+    return new Pacient(id, nom, `${nom.toLowerCase()}@test.cat`, protocol, false, false, []);
 }
 
 function crearEspecialista(id: number, nom: string, tipus: TipusActivitat = TipusActivitat.NEUROLOGIA): Especialista {
@@ -202,5 +202,35 @@ describe("GestorDisponibilitats - Algorisme d'intersecció dispersa", () => {
 
         assert.equal(gestor.estaDisponible("1", dt(9, 30), dt(10, 30)), true);
         assert.equal(gestor.estaDisponible("1", dt(10, 30), dt(11, 30)), false);
+    });
+});
+
+describe("Indisponibilitats - disponibilitat completa per defecte", () => {
+    it("inicialitza l'horitzó i resta indisponibilitats de pacient", () => {
+        const gestor = new GestorDisponibilitats(dt(8), dt(15));
+        const p = crearPacient(1, "Anna");
+        gestor.afegirIndisponibilitat(p, dt(10), dt(11));
+        gestor.afegirIndisponibilitat(p, dt(10,30), dt(12));
+        const f = gestor.obtenirFrangesPacient(1);
+        assert.deepEqual(f.map(x => x.getDuradaMinuts()), [120,180]);
+        assert.equal(gestor.minutsDisponiblesPacient(1, [new FranjaHoraria(dt(9),dt(13)),new FranjaHoraria(dt(12),dt(14))]), 180);
+    });
+    it("no torna a obrir un calendari completament bloquejat", () => {
+        const gestor = new GestorDisponibilitats(dt(8),dt(15));
+        const p = crearPacient(1,"Anna");
+        gestor.afegirIndisponibilitat(p,dt(8),dt(15));
+        gestor.assegurarDisponibilitatCompleta(p);
+        assert.equal(gestor.obtenirFrangesPacient(1).length,0);
+    });
+    it("respecta disponibilitats explícites i els bloquejos del professional", () => {
+        const gestor = new GestorDisponibilitats(dt(8),dt(15));
+        const p = crearPacient(1,"Anna");
+        const e = crearEspecialista(101,"Joan");
+        gestor.afegirDisponibilitatPacient(p,dt(9),dt(12));
+        gestor.assegurarDisponibilitatCompleta(p);
+        gestor.afegirIndisponibilitat(e,dt(10),dt(11));
+        assert.equal(gestor.obtenirFrangesPacient(1)[0].getDuradaMinuts(),180);
+        assert.deepEqual(gestor.obtenirInterseccions(1,101).map(f=>f.getDuradaMinuts()),[60,60]);
+        assert.equal(gestor.estaDisponible("REC:NEU01",dt(9),dt(10)),false);
     });
 });

@@ -10,7 +10,9 @@ export class Requisit {
     constructor(
         activitatOrigen: Activitat,
         activitatDesti: Activitat,
-        tipus: TipusRequisit
+        tipus: TipusRequisit,
+        private visitaOrigenId: number | null = null,
+        private visitaDestiId: number | null = null
     ) {
         this.activitatOrigen = activitatOrigen;
         this.activitatDesti = activitatDesti;
@@ -28,4 +30,6 @@ export class Requisit {
     public getTipus(): TipusRequisit {
         return this.tipus;
     }
+    public getVisitaOrigenId(): number | null { return this.visitaOrigenId; }
+    public getVisitaDestiId(): number | null { return this.visitaDestiId; }
 }

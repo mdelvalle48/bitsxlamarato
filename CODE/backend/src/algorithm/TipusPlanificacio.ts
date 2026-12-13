@@ -43,3 +43,10 @@ export class TascaPendent {
         return this.dataMax;
     }
 }
+import { Cita } from "../domain/Cita";
+export interface ResultatPlanificacio {
+    cites: Cita[];
+    noAssignades: { tasca: TascaPendent; motiu: string }[];
+    d0Planificats: Map<number, Date>;
+    conflictes: string[];
+}

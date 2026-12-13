@@ -29,7 +29,11 @@ export class GestorDisponibilitats {
     private matriuActualitzada: boolean;
     private ultimaDuradaMinima: number;
 
-    constructor() {
+    constructor(
+        private iniciHoritzó: Date = new Date(2027, 0, 1),
+        private fiHoritzó: Date = new Date(2028, 0, 1)
+    ) {
+        if (!(iniciHoritzó < fiHoritzó)) throw new Error("Horitzó de disponibilitat invàlid");
         this.disponibilitats = new Map();
         this.pacients = new Map();
         this.especialistes = new Map();
@@ -38,6 +42,36 @@ export class GestorDisponibilitats {
         this.matriuInterseccions = new Map();
         this.matriuActualitzada = true;
         this.ultimaDuradaMinima = 0;
+    }
+
+    /** Inicialitza només usuaris sense calendari. Un calendari buit ja existent
+     * significa indisponibilitat total, no pas disponibilitat completa. */
+    public assegurarDisponibilitatCompleta(usuari: Usuari): void {
+        if (usuari instanceof Pacient) {
+            if (!this.pacients.has(usuari.getId())) {
+                this.afegirDisponibilitatPacient(usuari, this.iniciHoritzó, this.fiHoritzó);
+            }
+        } else if (usuari instanceof Especialista) {
+            if (!this.especialistes.has(usuari.getId())) {
+                this.afegirDisponibilitatEspecialista(usuari, this.iniciHoritzó, this.fiHoritzó);
+            }
+        } else throw new Error("Usuari no planificable");
+    }
+
+    /** API per al frontend: bloqueja una franja. El recurs professional
+     * continua subjecte al seu calendari FREE independent. */
+    public afegirIndisponibilitat(usuari: Usuari, inici: Date, fi: Date): void {
+        if (!(inici < fi)) throw new Error("Indisponibilitat invàlida");
+        this.assegurarDisponibilitatCompleta(usuari);
+        this.eliminarDisponibilitat(usuari, inici, fi);
+    }
+
+    /** Minuts disponibles en un conjunt de finestres (unió, sense duplicats). */
+    public minutsDisponiblesPacient(id: number, finestres: FranjaHoraria[]): number {
+        let unio: FranjaHoraria[] = [];
+        for (const f of finestres) unio = GestorDisponibilitats.inserirIFusionarFranja(unio, f);
+        return GestorDisponibilitats.intersecarLlistesOrdenades(this.obtenirFrangesPacient(id), unio)
+            .reduce((s, f) => s + f.getDuradaMinuts(), 0);
     }
 
     /**
@@ -326,6 +360,10 @@ export class GestorDisponibilitats {
 
     public obtenirFrangesPacient(pacientId: number): FranjaHoraria[] {
         return [...(this.disponibilitatPacients.get(pacientId) ?? [])];
+    }
+
+    public teCalendariEspecialista(especialistaId: number): boolean {
+        return this.especialistes.has(especialistaId);
     }
 
     public obtenirFrangesEspecialista(especialistaId: number): FranjaHoraria[] {
