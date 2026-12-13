@@ -1,0 +1,6713 @@
+{
+  "mode": "base",
+  "assignades": 478,
+  "total": 478,
+  "cites": [
+    {
+      "id": 146,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Consentiment informat",
+      "inici": "2027-02-01T07:00:00.000Z",
+      "fi": "2027-02-01T07:30:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 147,
+      "pacient": "P002",
+      "especialista": "Infermeria 1",
+      "visita": "Selecció",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-01T07:35:00.000Z",
+      "fi": "2027-02-01T08:05:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 1,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Consentiment informat",
+      "inici": "2027-02-01T08:00:00.000Z",
+      "fi": "2027-02-01T08:30:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "CONFIRMADA"
+    },
+    {
+      "id": 150,
+      "pacient": "P002",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-01T08:10:00.000Z",
+      "fi": "2027-02-01T08:55:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 3,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Selecció",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-01T08:35:00.000Z",
+      "fi": "2027-02-01T09:05:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 242,
+      "pacient": "P004",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Consentiment informat",
+      "inici": "2027-02-01T09:05:00.000Z",
+      "fi": "2027-02-01T09:35:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 6,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-01T09:10:00.000Z",
+      "fi": "2027-02-01T09:55:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 243,
+      "pacient": "P004",
+      "especialista": "Infermeria 1",
+      "visita": "Selecció",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-01T09:40:00.000Z",
+      "fi": "2027-02-01T10:10:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 246,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-01T10:15:00.000Z",
+      "fi": "2027-02-01T11:00:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 7,
+      "pacient": "P001",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Selecció",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-01T10:30:00.000Z",
+      "fi": "2027-02-01T11:45:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 50,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Consentiment informat",
+      "inici": "2027-02-02T07:00:00.000Z",
+      "fi": "2027-02-02T07:30:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 245,
+      "pacient": "P004",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "RM cerebral",
+      "inici": "2027-02-02T07:00:00.000Z",
+      "fi": "2027-02-02T07:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 51,
+      "pacient": "P003",
+      "especialista": "Infermeria 1",
+      "visita": "Selecció",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-02T07:35:00.000Z",
+      "fi": "2027-02-02T08:05:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 193,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Consentiment informat",
+      "inici": "2027-02-02T07:40:00.000Z",
+      "fi": "2027-02-02T08:10:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 2,
+      "pacient": "P001",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "RM cerebral",
+      "inici": "2027-02-02T08:00:00.000Z",
+      "fi": "2027-02-02T08:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "CONFIRMADA"
+    },
+    {
+      "id": 247,
+      "pacient": "P004",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Selecció",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-02T08:05:00.000Z",
+      "fi": "2027-02-02T09:20:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 194,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Selecció",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-02T08:15:00.000Z",
+      "fi": "2027-02-02T08:45:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 198,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-02T08:50:00.000Z",
+      "fi": "2027-02-02T09:35:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 53,
+      "pacient": "P003",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "RM cerebral",
+      "inici": "2027-02-02T09:00:00.000Z",
+      "fi": "2027-02-02T09:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 196,
+      "pacient": "P005",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "RM cerebral",
+      "inici": "2027-02-02T10:00:00.000Z",
+      "fi": "2027-02-02T10:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 55,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-02T10:05:00.000Z",
+      "fi": "2027-02-02T10:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 56,
+      "pacient": "P003",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Selecció",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-02T10:55:00.000Z",
+      "fi": "2027-02-02T12:10:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 4,
+      "pacient": "P001",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET amiloide",
+      "inici": "2027-02-03T07:00:00.000Z",
+      "fi": "2027-02-03T09:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 151,
+      "pacient": "P002",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Selecció",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-03T08:00:00.000Z",
+      "fi": "2027-02-03T09:15:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 52,
+      "pacient": "P003",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET amiloide",
+      "inici": "2027-02-03T09:10:00.000Z",
+      "fi": "2027-02-03T11:10:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 8,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-04T07:00:00.000Z",
+      "fi": "2027-02-04T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 149,
+      "pacient": "P002",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "RM cerebral",
+      "inici": "2027-02-04T07:00:00.000Z",
+      "fi": "2027-02-04T07:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 199,
+      "pacient": "P005",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Selecció",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-04T07:00:00.000Z",
+      "fi": "2027-02-04T08:15:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 57,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-04T07:30:00.000Z",
+      "fi": "2027-02-04T07:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 432,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Consentiment informat",
+      "inici": "2027-02-04T08:00:00.000Z",
+      "fi": "2027-02-04T08:30:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 433,
+      "pacient": "P006",
+      "especialista": "Infermeria 1",
+      "visita": "Selecció",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-04T08:35:00.000Z",
+      "fi": "2027-02-04T09:05:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 435,
+      "pacient": "P006",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "RM cerebral",
+      "inici": "2027-02-04T09:20:00.000Z",
+      "fi": "2027-02-04T10:10:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 436,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-04T10:25:00.000Z",
+      "fi": "2027-02-04T11:10:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 5,
+      "pacient": "P001",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET tau",
+      "inici": "2027-02-05T07:00:00.000Z",
+      "fi": "2027-02-05T09:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 437,
+      "pacient": "P006",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Selecció",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-05T07:00:00.000Z",
+      "fi": "2027-02-05T08:15:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 54,
+      "pacient": "P003",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET tau",
+      "inici": "2027-02-05T09:10:00.000Z",
+      "fi": "2027-02-05T11:10:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 9,
+      "pacient": "P001",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-05T09:15:00.000Z",
+      "fi": "2027-02-05T09:35:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 58,
+      "pacient": "P003",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-05T11:25:00.000Z",
+      "fi": "2027-02-05T11:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 148,
+      "pacient": "P002",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET amiloide",
+      "inici": "2027-02-10T07:00:00.000Z",
+      "fi": "2027-02-10T09:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 336,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Consentiment informat",
+      "inici": "2027-02-10T07:00:00.000Z",
+      "fi": "2027-02-10T07:30:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 337,
+      "pacient": "P008",
+      "especialista": "Infermeria 1",
+      "visita": "Selecció",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-10T09:00:00.000Z",
+      "fi": "2027-02-10T09:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 341,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-10T09:35:00.000Z",
+      "fi": "2027-02-10T10:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 342,
+      "pacient": "P008",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Selecció",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-10T10:25:00.000Z",
+      "fi": "2027-02-10T11:40:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 152,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-11T07:00:00.000Z",
+      "fi": "2027-02-11T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 339,
+      "pacient": "P008",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "RM cerebral",
+      "inici": "2027-02-11T07:00:00.000Z",
+      "fi": "2027-02-11T07:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 153,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-11T07:30:00.000Z",
+      "fi": "2027-02-11T07:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 289,
+      "pacient": "P007",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Consentiment informat",
+      "inici": "2027-02-11T08:00:00.000Z",
+      "fi": "2027-02-11T08:30:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 290,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Selecció",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-11T08:35:00.000Z",
+      "fi": "2027-02-11T09:05:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 292,
+      "pacient": "P007",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "RM cerebral",
+      "inici": "2027-02-11T09:20:00.000Z",
+      "fi": "2027-02-11T10:10:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 293,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-11T10:25:00.000Z",
+      "fi": "2027-02-11T11:10:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 195,
+      "pacient": "P005",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET amiloide",
+      "inici": "2027-02-12T07:00:00.000Z",
+      "fi": "2027-02-12T09:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 294,
+      "pacient": "P007",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Selecció",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-12T07:30:00.000Z",
+      "fi": "2027-02-12T08:45:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 200,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-15T07:00:00.000Z",
+      "fi": "2027-02-15T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 10,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-16T07:00:00.000Z",
+      "fi": "2027-02-16T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 11,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-16T09:00:00.000Z",
+      "fi": "2027-02-16T09:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 12,
+      "pacient": "P001",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Basal",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-16T09:50:00.000Z",
+      "fi": "2027-02-16T11:05:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 99,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Consentiment informat",
+      "inici": "2027-02-16T09:55:00.000Z",
+      "fi": "2027-02-16T10:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 100,
+      "pacient": "P009",
+      "especialista": "Infermeria 1",
+      "visita": "Selecció",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-16T10:30:00.000Z",
+      "fi": "2027-02-16T11:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 102,
+      "pacient": "P009",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "RM cerebral",
+      "inici": "2027-02-16T11:15:00.000Z",
+      "fi": "2027-02-16T12:05:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 13,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-16T11:20:00.000Z",
+      "fi": "2027-02-16T11:40:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 101,
+      "pacient": "P009",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET amiloide",
+      "inici": "2027-02-17T07:00:00.000Z",
+      "fi": "2027-02-17T09:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 154,
+      "pacient": "P002",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-17T07:00:00.000Z",
+      "fi": "2027-02-17T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 155,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-17T07:35:00.000Z",
+      "fi": "2027-02-17T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 156,
+      "pacient": "P002",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Basal",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-17T08:25:00.000Z",
+      "fi": "2027-02-17T09:40:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 244,
+      "pacient": "P004",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET amiloide",
+      "inici": "2027-02-17T09:10:00.000Z",
+      "fi": "2027-02-17T11:10:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 103,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-17T09:15:00.000Z",
+      "fi": "2027-02-17T10:00:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 157,
+      "pacient": "P002",
+      "especialista": "Neurologia 2",
+      "visita": "Basal",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-17T09:55:00.000Z",
+      "fi": "2027-02-17T10:15:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 104,
+      "pacient": "P009",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Selecció",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-17T10:05:00.000Z",
+      "fi": "2027-02-17T11:20:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 385,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Consentiment informat",
+      "inici": "2027-02-18T07:00:00.000Z",
+      "fi": "2027-02-18T07:30:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 388,
+      "pacient": "P010",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "RM cerebral",
+      "inici": "2027-02-18T07:45:00.000Z",
+      "fi": "2027-02-18T08:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 14,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-02-18T08:30:00.000Z",
+      "fi": "2027-02-18T10:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 390,
+      "pacient": "P010",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Selecció",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-18T08:50:00.000Z",
+      "fi": "2027-02-18T10:05:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 158,
+      "pacient": "P002",
+      "especialista": "Infermeria 2",
+      "visita": "Basal",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-02-18T09:00:00.000Z",
+      "fi": "2027-02-18T11:00:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 15,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-18T10:35:00.000Z",
+      "fi": "2027-02-18T10:55:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 386,
+      "pacient": "P010",
+      "especialista": "Infermeria 1",
+      "visita": "Selecció",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-18T10:40:00.000Z",
+      "fi": "2027-02-18T11:10:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 159,
+      "pacient": "P002",
+      "especialista": "Neurologia 2",
+      "visita": "Basal",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-18T11:05:00.000Z",
+      "fi": "2027-02-18T11:25:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 389,
+      "pacient": "P010",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-18T11:35:00.000Z",
+      "fi": "2027-02-18T12:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 197,
+      "pacient": "P005",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET tau",
+      "inici": "2027-02-19T07:00:00.000Z",
+      "fi": "2027-02-19T09:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 105,
+      "pacient": "P009",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-19T09:00:00.000Z",
+      "fi": "2027-02-19T09:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 291,
+      "pacient": "P007",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET amiloide",
+      "inici": "2027-02-19T09:10:00.000Z",
+      "fi": "2027-02-19T11:10:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 106,
+      "pacient": "P009",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-19T09:30:00.000Z",
+      "fi": "2027-02-19T09:50:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 201,
+      "pacient": "P005",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-19T10:00:00.000Z",
+      "fi": "2027-02-19T10:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 248,
+      "pacient": "P004",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-19T10:30:00.000Z",
+      "fi": "2027-02-19T10:50:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 249,
+      "pacient": "P004",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-19T11:00:00.000Z",
+      "fi": "2027-02-19T11:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 250,
+      "pacient": "P004",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-22T07:00:00.000Z",
+      "fi": "2027-02-22T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 251,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-22T07:35:00.000Z",
+      "fi": "2027-02-22T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 252,
+      "pacient": "P004",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Basal",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-22T08:25:00.000Z",
+      "fi": "2027-02-22T09:40:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 295,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-22T08:30:00.000Z",
+      "fi": "2027-02-22T08:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 296,
+      "pacient": "P007",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-22T08:55:00.000Z",
+      "fi": "2027-02-22T09:15:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 253,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-22T09:55:00.000Z",
+      "fi": "2027-02-22T10:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 59,
+      "pacient": "P003",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Constants i extracció",
+      "inici": "2027-02-23T07:00:00.000Z",
+      "fi": "2027-02-23T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 254,
+      "pacient": "P004",
+      "especialista": "Infermeria 2",
+      "visita": "Basal",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-02-23T07:00:00.000Z",
+      "fi": "2027-02-23T09:00:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 60,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-02-23T07:35:00.000Z",
+      "fi": "2027-02-23T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 61,
+      "pacient": "P003",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Basal",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-02-23T08:30:00.000Z",
+      "fi": "2027-02-23T09:45:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 255,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-23T09:05:00.000Z",
+      "fi": "2027-02-23T09:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 62,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-23T10:00:00.000Z",
+      "fi": "2027-02-23T10:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 338,
+      "pacient": "P008",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET amiloide",
+      "inici": "2027-02-24T07:00:00.000Z",
+      "fi": "2027-02-24T09:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 434,
+      "pacient": "P006",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET amiloide",
+      "inici": "2027-02-24T09:10:00.000Z",
+      "fi": "2027-02-24T11:10:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 63,
+      "pacient": "P003",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-02-25T07:00:00.000Z",
+      "fi": "2027-02-25T09:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 343,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-25T08:00:00.000Z",
+      "fi": "2027-02-25T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 438,
+      "pacient": "P006",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-02-25T08:00:00.000Z",
+      "fi": "2027-02-25T08:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 439,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-25T08:30:00.000Z",
+      "fi": "2027-02-25T08:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 64,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-25T09:05:00.000Z",
+      "fi": "2027-02-25T09:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 340,
+      "pacient": "P008",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET tau",
+      "inici": "2027-02-26T07:00:00.000Z",
+      "fi": "2027-02-26T09:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 387,
+      "pacient": "P010",
+      "especialista": null,
+      "visita": "Selecció",
+      "activitat": "PET amiloide",
+      "inici": "2027-02-26T09:10:00.000Z",
+      "fi": "2027-02-26T11:10:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 344,
+      "pacient": "P008",
+      "especialista": "Neurologia 2",
+      "visita": "Selecció",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-02-26T09:15:00.000Z",
+      "fi": "2027-02-26T09:35:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 202,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-01T07:00:00.000Z",
+      "fi": "2027-03-01T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 391,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-01T07:00:00.000Z",
+      "fi": "2027-03-01T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 392,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Selecció",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-01T07:30:00.000Z",
+      "fi": "2027-03-01T07:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 203,
+      "pacient": "P005",
+      "especialista": "Neurologia 2",
+      "visita": "Basal",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-01T08:00:00.000Z",
+      "fi": "2027-03-01T08:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 205,
+      "pacient": "P005",
+      "especialista": "Neurologia 2",
+      "visita": "Basal",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-01T08:55:00.000Z",
+      "fi": "2027-03-01T09:15:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 204,
+      "pacient": "P005",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Basal",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-03-01T10:00:00.000Z",
+      "fi": "2027-03-01T11:15:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 206,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-02T07:00:00.000Z",
+      "fi": "2027-03-02T09:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 440,
+      "pacient": "P006",
+      "especialista": "Infermeria 2",
+      "visita": "Basal",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-02T07:00:00.000Z",
+      "fi": "2027-03-02T07:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 441,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-02T08:00:00.000Z",
+      "fi": "2027-03-02T08:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 442,
+      "pacient": "P006",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Basal",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-03-02T08:50:00.000Z",
+      "fi": "2027-03-02T10:05:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 207,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-02T09:05:00.000Z",
+      "fi": "2027-03-02T09:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 443,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-02T10:20:00.000Z",
+      "fi": "2027-03-02T10:40:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 444,
+      "pacient": "P006",
+      "especialista": "Infermeria 2",
+      "visita": "Basal",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-04T07:00:00.000Z",
+      "fi": "2027-03-04T09:00:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 445,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-04T09:05:00.000Z",
+      "fi": "2027-03-04T09:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 345,
+      "pacient": "P008",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-09T07:00:00.000Z",
+      "fi": "2027-03-09T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 346,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-09T07:35:00.000Z",
+      "fi": "2027-03-09T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 347,
+      "pacient": "P008",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Basal",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-03-09T08:30:00.000Z",
+      "fi": "2027-03-09T09:45:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 348,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-09T10:00:00.000Z",
+      "fi": "2027-03-09T10:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 297,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-10T07:00:00.000Z",
+      "fi": "2027-03-10T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 349,
+      "pacient": "P008",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-10T07:40:00.000Z",
+      "fi": "2027-03-10T09:40:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 298,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-10T08:00:00.000Z",
+      "fi": "2027-03-10T08:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 299,
+      "pacient": "P007",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Basal",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-03-10T08:50:00.000Z",
+      "fi": "2027-03-10T10:05:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 350,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-10T09:45:00.000Z",
+      "fi": "2027-03-10T10:05:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 300,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-10T10:20:00.000Z",
+      "fi": "2027-03-10T10:40:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 301,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-11T07:00:00.000Z",
+      "fi": "2027-03-11T09:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 302,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-11T09:05:00.000Z",
+      "fi": "2027-03-11T09:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 16,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-15T07:00:00.000Z",
+      "fi": "2027-03-15T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 107,
+      "pacient": "P009",
+      "especialista": "Infermeria 2",
+      "visita": "Basal",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-15T07:00:00.000Z",
+      "fi": "2027-03-15T07:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 17,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-15T07:35:00.000Z",
+      "fi": "2027-03-15T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 160,
+      "pacient": "P002",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-15T07:40:00.000Z",
+      "fi": "2027-03-15T08:10:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 18,
+      "pacient": "P001",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 4",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-15T08:25:00.000Z",
+      "fi": "2027-03-15T08:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 108,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-15T08:30:00.000Z",
+      "fi": "2027-03-15T09:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 19,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-15T08:50:00.000Z",
+      "fi": "2027-03-15T10:50:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 110,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-15T09:25:00.000Z",
+      "fi": "2027-03-15T09:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 161,
+      "pacient": "P002",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 4",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-15T09:30:00.000Z",
+      "fi": "2027-03-15T10:15:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 109,
+      "pacient": "P009",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Basal",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-03-15T10:00:00.000Z",
+      "fi": "2027-03-15T11:15:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 162,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-15T10:20:00.000Z",
+      "fi": "2027-03-15T10:40:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 163,
+      "pacient": "P002",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 4",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-15T10:45:00.000Z",
+      "fi": "2027-03-15T12:45:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 20,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-15T10:55:00.000Z",
+      "fi": "2027-03-15T11:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 164,
+      "pacient": "P002",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 4",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-15T12:50:00.000Z",
+      "fi": "2027-03-15T13:10:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 111,
+      "pacient": "P009",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-16T07:00:00.000Z",
+      "fi": "2027-03-16T09:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 393,
+      "pacient": "P010",
+      "especialista": "Infermeria 2",
+      "visita": "Basal",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-16T07:00:00.000Z",
+      "fi": "2027-03-16T07:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 394,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-16T07:35:00.000Z",
+      "fi": "2027-03-16T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 396,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-16T08:30:00.000Z",
+      "fi": "2027-03-16T08:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 395,
+      "pacient": "P010",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Basal",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-03-16T09:00:00.000Z",
+      "fi": "2027-03-16T10:15:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 112,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-16T09:05:00.000Z",
+      "fi": "2027-03-16T09:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 397,
+      "pacient": "P010",
+      "especialista": "Infermeria 1",
+      "visita": "Basal",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-18T08:00:00.000Z",
+      "fi": "2027-03-18T10:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 398,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Basal",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-18T10:05:00.000Z",
+      "fi": "2027-03-18T10:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 256,
+      "pacient": "P004",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-19T08:00:00.000Z",
+      "fi": "2027-03-19T08:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 257,
+      "pacient": "P004",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 4",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-19T08:35:00.000Z",
+      "fi": "2027-03-19T09:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 258,
+      "pacient": "P004",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 4",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-19T09:30:00.000Z",
+      "fi": "2027-03-19T09:50:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 259,
+      "pacient": "P004",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-19T09:55:00.000Z",
+      "fi": "2027-03-19T11:55:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 260,
+      "pacient": "P004",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 4",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-19T12:00:00.000Z",
+      "fi": "2027-03-19T12:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 65,
+      "pacient": "P003",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-23T07:00:00.000Z",
+      "fi": "2027-03-23T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 66,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-23T07:35:00.000Z",
+      "fi": "2027-03-23T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 67,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-23T08:30:00.000Z",
+      "fi": "2027-03-23T08:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 68,
+      "pacient": "P003",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-23T08:55:00.000Z",
+      "fi": "2027-03-23T10:55:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 69,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-23T11:00:00.000Z",
+      "fi": "2027-03-23T11:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 208,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-30T06:00:00.000Z",
+      "fi": "2027-03-30T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 446,
+      "pacient": "P006",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 4",
+      "activitat": "Constants i extracció",
+      "inici": "2027-03-30T06:00:00.000Z",
+      "fi": "2027-03-30T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 209,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-30T07:00:00.000Z",
+      "fi": "2027-03-30T07:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 210,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-30T07:55:00.000Z",
+      "fi": "2027-03-30T08:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 211,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-30T08:20:00.000Z",
+      "fi": "2027-03-30T10:20:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 447,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-03-30T08:25:00.000Z",
+      "fi": "2027-03-30T09:10:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 448,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-03-30T09:20:00.000Z",
+      "fi": "2027-03-30T09:40:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 212,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-30T10:25:00.000Z",
+      "fi": "2027-03-30T10:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 449,
+      "pacient": "P006",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-03-31T08:30:00.000Z",
+      "fi": "2027-03-31T10:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 450,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-03-31T10:35:00.000Z",
+      "fi": "2027-03-31T10:55:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 303,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Constants i extracció",
+      "inici": "2027-04-05T06:00:00.000Z",
+      "fi": "2027-04-05T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 304,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-04-05T06:35:00.000Z",
+      "fi": "2027-04-05T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 305,
+      "pacient": "P007",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 4",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-04-05T07:25:00.000Z",
+      "fi": "2027-04-05T07:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 306,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-04-05T07:50:00.000Z",
+      "fi": "2027-04-05T09:50:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 307,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-04-05T09:55:00.000Z",
+      "fi": "2027-04-05T10:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 351,
+      "pacient": "P008",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 4",
+      "activitat": "Constants i extracció",
+      "inici": "2027-04-06T06:00:00.000Z",
+      "fi": "2027-04-06T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 352,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-04-06T06:35:00.000Z",
+      "fi": "2027-04-06T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 353,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-04-06T07:30:00.000Z",
+      "fi": "2027-04-06T07:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 354,
+      "pacient": "P008",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-04-06T07:55:00.000Z",
+      "fi": "2027-04-06T09:55:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 355,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-04-06T10:00:00.000Z",
+      "fi": "2027-04-06T10:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 113,
+      "pacient": "P009",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 4",
+      "activitat": "Constants i extracció",
+      "inici": "2027-04-09T06:30:00.000Z",
+      "fi": "2027-04-09T07:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 114,
+      "pacient": "P009",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 4",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-04-09T08:00:00.000Z",
+      "fi": "2027-04-09T08:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 115,
+      "pacient": "P009",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 4",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-04-09T08:55:00.000Z",
+      "fi": "2027-04-09T09:15:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 116,
+      "pacient": "P009",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 4",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-04-09T09:20:00.000Z",
+      "fi": "2027-04-09T11:20:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 117,
+      "pacient": "P009",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 4",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-04-09T11:25:00.000Z",
+      "fi": "2027-04-09T11:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 21,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Constants i extracció",
+      "inici": "2027-04-12T06:00:00.000Z",
+      "fi": "2027-04-12T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 165,
+      "pacient": "P002",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Constants i extracció",
+      "inici": "2027-04-12T06:40:00.000Z",
+      "fi": "2027-04-12T07:10:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 23,
+      "pacient": "P001",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 8",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-04-12T07:00:00.000Z",
+      "fi": "2027-04-12T07:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 399,
+      "pacient": "P010",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 4",
+      "activitat": "Constants i extracció",
+      "inici": "2027-04-12T07:00:00.000Z",
+      "fi": "2027-04-12T07:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 167,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-04-12T07:30:00.000Z",
+      "fi": "2027-04-12T08:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 400,
+      "pacient": "P010",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 4",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-04-12T07:55:00.000Z",
+      "fi": "2027-04-12T08:40:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 401,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-04-12T08:45:00.000Z",
+      "fi": "2027-04-12T09:05:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 402,
+      "pacient": "P010",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 4",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-04-12T09:10:00.000Z",
+      "fi": "2027-04-12T11:10:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 403,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 4",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-04-12T11:15:00.000Z",
+      "fi": "2027-04-12T11:35:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 22,
+      "pacient": "P001",
+      "especialista": null,
+      "visita": "Setmana 8",
+      "activitat": "RM cerebral",
+      "inici": "2027-04-13T06:00:00.000Z",
+      "fi": "2027-04-13T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 24,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-04-14T06:00:00.000Z",
+      "fi": "2027-04-14T06:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 25,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-04-14T07:00:00.000Z",
+      "fi": "2027-04-14T09:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 26,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-04-14T09:05:00.000Z",
+      "fi": "2027-04-14T09:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 166,
+      "pacient": "P002",
+      "especialista": null,
+      "visita": "Setmana 8",
+      "activitat": "RM cerebral",
+      "inici": "2027-04-15T06:00:00.000Z",
+      "fi": "2027-04-15T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 261,
+      "pacient": "P004",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 8",
+      "activitat": "Constants i extracció",
+      "inici": "2027-04-16T06:00:00.000Z",
+      "fi": "2027-04-16T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 168,
+      "pacient": "P002",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 8",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-04-16T07:00:00.000Z",
+      "fi": "2027-04-16T07:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 169,
+      "pacient": "P002",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-04-16T07:30:00.000Z",
+      "fi": "2027-04-16T09:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 263,
+      "pacient": "P004",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 8",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-04-16T07:30:00.000Z",
+      "fi": "2027-04-16T08:15:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 170,
+      "pacient": "P002",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 8",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-04-16T09:35:00.000Z",
+      "fi": "2027-04-16T09:55:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 70,
+      "pacient": "P003",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Constants i extracció",
+      "inici": "2027-04-20T06:00:00.000Z",
+      "fi": "2027-04-20T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 71,
+      "pacient": "P003",
+      "especialista": null,
+      "visita": "Setmana 8",
+      "activitat": "RM cerebral",
+      "inici": "2027-04-20T06:45:00.000Z",
+      "fi": "2027-04-20T07:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 262,
+      "pacient": "P004",
+      "especialista": null,
+      "visita": "Setmana 8",
+      "activitat": "RM cerebral",
+      "inici": "2027-04-20T07:45:00.000Z",
+      "fi": "2027-04-20T08:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 72,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-04-20T07:50:00.000Z",
+      "fi": "2027-04-20T08:35:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 73,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-04-21T06:00:00.000Z",
+      "fi": "2027-04-21T06:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 74,
+      "pacient": "P003",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-04-21T06:25:00.000Z",
+      "fi": "2027-04-21T08:25:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 264,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-04-21T06:30:00.000Z",
+      "fi": "2027-04-21T06:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 75,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-04-21T08:30:00.000Z",
+      "fi": "2027-04-21T08:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 265,
+      "pacient": "P004",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-04-21T08:35:00.000Z",
+      "fi": "2027-04-21T10:35:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 266,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-04-21T10:40:00.000Z",
+      "fi": "2027-04-21T11:00:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 213,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Constants i extracció",
+      "inici": "2027-04-23T06:00:00.000Z",
+      "fi": "2027-04-23T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 215,
+      "pacient": "P005",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 8",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-04-23T08:30:00.000Z",
+      "fi": "2027-04-23T09:15:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 451,
+      "pacient": "P006",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Constants i extracció",
+      "inici": "2027-04-26T06:00:00.000Z",
+      "fi": "2027-04-26T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 453,
+      "pacient": "P006",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 8",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-04-26T07:00:00.000Z",
+      "fi": "2027-04-26T07:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 214,
+      "pacient": "P005",
+      "especialista": null,
+      "visita": "Setmana 8",
+      "activitat": "RM cerebral",
+      "inici": "2027-04-27T06:00:00.000Z",
+      "fi": "2027-04-27T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 452,
+      "pacient": "P006",
+      "especialista": null,
+      "visita": "Setmana 8",
+      "activitat": "RM cerebral",
+      "inici": "2027-04-27T07:00:00.000Z",
+      "fi": "2027-04-27T07:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 454,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-04-28T06:00:00.000Z",
+      "fi": "2027-04-28T06:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 455,
+      "pacient": "P006",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-04-28T06:30:00.000Z",
+      "fi": "2027-04-28T08:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 456,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-04-28T08:35:00.000Z",
+      "fi": "2027-04-28T08:55:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 216,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-04-29T06:00:00.000Z",
+      "fi": "2027-04-29T06:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 217,
+      "pacient": "P005",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 8",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-04-29T06:25:00.000Z",
+      "fi": "2027-04-29T08:25:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 218,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-04-29T08:30:00.000Z",
+      "fi": "2027-04-29T08:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 308,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-03T06:00:00.000Z",
+      "fi": "2027-05-03T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 310,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-03T07:30:00.000Z",
+      "fi": "2027-05-03T08:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 356,
+      "pacient": "P008",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 8",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-04T06:00:00.000Z",
+      "fi": "2027-05-04T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 357,
+      "pacient": "P008",
+      "especialista": null,
+      "visita": "Setmana 8",
+      "activitat": "RM cerebral",
+      "inici": "2027-05-04T06:45:00.000Z",
+      "fi": "2027-05-04T07:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 358,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-04T07:50:00.000Z",
+      "fi": "2027-05-04T08:35:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 359,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-05T06:00:00.000Z",
+      "fi": "2027-05-05T06:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 360,
+      "pacient": "P008",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-05T06:25:00.000Z",
+      "fi": "2027-05-05T08:25:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 361,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-05T08:30:00.000Z",
+      "fi": "2027-05-05T08:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 27,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-06T06:00:00.000Z",
+      "fi": "2027-05-06T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 309,
+      "pacient": "P007",
+      "especialista": null,
+      "visita": "Setmana 8",
+      "activitat": "RM cerebral",
+      "inici": "2027-05-06T06:00:00.000Z",
+      "fi": "2027-05-06T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 28,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-06T06:35:00.000Z",
+      "fi": "2027-05-06T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 29,
+      "pacient": "P001",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-05-06T07:30:00.000Z",
+      "fi": "2027-05-06T08:45:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 171,
+      "pacient": "P002",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 12",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-06T07:30:00.000Z",
+      "fi": "2027-05-06T08:00:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 172,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-06T08:05:00.000Z",
+      "fi": "2027-05-06T08:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 173,
+      "pacient": "P002",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-05-06T08:55:00.000Z",
+      "fi": "2027-05-06T10:10:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 30,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-06T09:00:00.000Z",
+      "fi": "2027-05-06T09:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 174,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-06T10:25:00.000Z",
+      "fi": "2027-05-06T10:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 118,
+      "pacient": "P009",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 8",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-07T06:00:00.000Z",
+      "fi": "2027-05-07T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 31,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-07T06:30:00.000Z",
+      "fi": "2027-05-07T08:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 120,
+      "pacient": "P009",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 8",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-07T07:00:00.000Z",
+      "fi": "2027-05-07T07:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 175,
+      "pacient": "P002",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 12",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-07T08:00:00.000Z",
+      "fi": "2027-05-07T10:00:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 32,
+      "pacient": "P001",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-07T09:30:00.000Z",
+      "fi": "2027-05-07T09:50:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 176,
+      "pacient": "P002",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-07T10:05:00.000Z",
+      "fi": "2027-05-07T10:25:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 311,
+      "pacient": "P007",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 8",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-07T10:35:00.000Z",
+      "fi": "2027-05-07T10:55:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 312,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-10T06:00:00.000Z",
+      "fi": "2027-05-10T08:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 404,
+      "pacient": "P010",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 8",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-10T06:00:00.000Z",
+      "fi": "2027-05-10T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 406,
+      "pacient": "P010",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 8",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-10T07:00:00.000Z",
+      "fi": "2027-05-10T07:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 313,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-10T08:05:00.000Z",
+      "fi": "2027-05-10T08:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 119,
+      "pacient": "P009",
+      "especialista": null,
+      "visita": "Setmana 8",
+      "activitat": "RM cerebral",
+      "inici": "2027-05-11T06:00:00.000Z",
+      "fi": "2027-05-11T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 267,
+      "pacient": "P004",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 12",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-11T06:00:00.000Z",
+      "fi": "2027-05-11T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 269,
+      "pacient": "P004",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-05-11T06:35:00.000Z",
+      "fi": "2027-05-11T07:50:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 405,
+      "pacient": "P010",
+      "especialista": null,
+      "visita": "Setmana 8",
+      "activitat": "RM cerebral",
+      "inici": "2027-05-11T07:00:00.000Z",
+      "fi": "2027-05-11T07:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 268,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-11T08:30:00.000Z",
+      "fi": "2027-05-11T09:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 270,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-11T09:25:00.000Z",
+      "fi": "2027-05-11T09:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 121,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-12T06:00:00.000Z",
+      "fi": "2027-05-12T06:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 122,
+      "pacient": "P009",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-12T08:00:00.000Z",
+      "fi": "2027-05-12T10:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 123,
+      "pacient": "P009",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 8",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-12T10:05:00.000Z",
+      "fi": "2027-05-12T10:25:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 76,
+      "pacient": "P003",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-13T06:00:00.000Z",
+      "fi": "2027-05-13T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 77,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-13T06:35:00.000Z",
+      "fi": "2027-05-13T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 407,
+      "pacient": "P010",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 8",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-13T07:00:00.000Z",
+      "fi": "2027-05-13T07:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 78,
+      "pacient": "P003",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-05-13T07:25:00.000Z",
+      "fi": "2027-05-13T08:40:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 408,
+      "pacient": "P010",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 8",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-13T07:25:00.000Z",
+      "fi": "2027-05-13T09:25:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 79,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-13T08:55:00.000Z",
+      "fi": "2027-05-13T09:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 409,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 8",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-13T09:30:00.000Z",
+      "fi": "2027-05-13T09:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 80,
+      "pacient": "P003",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 12",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-14T07:30:00.000Z",
+      "fi": "2027-05-14T09:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 271,
+      "pacient": "P004",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-14T08:00:00.000Z",
+      "fi": "2027-05-14T10:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 81,
+      "pacient": "P003",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-14T09:35:00.000Z",
+      "fi": "2027-05-14T09:55:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 272,
+      "pacient": "P004",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-14T10:05:00.000Z",
+      "fi": "2027-05-14T10:25:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 219,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-18T06:00:00.000Z",
+      "fi": "2027-05-18T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 220,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-18T06:35:00.000Z",
+      "fi": "2027-05-18T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 221,
+      "pacient": "P005",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-05-18T07:25:00.000Z",
+      "fi": "2027-05-18T08:40:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 222,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-18T08:55:00.000Z",
+      "fi": "2027-05-18T09:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 457,
+      "pacient": "P006",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 12",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-20T06:00:00.000Z",
+      "fi": "2027-05-20T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 458,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-20T06:35:00.000Z",
+      "fi": "2027-05-20T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 459,
+      "pacient": "P006",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-05-20T07:25:00.000Z",
+      "fi": "2027-05-20T08:40:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 223,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-20T07:30:00.000Z",
+      "fi": "2027-05-20T09:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 460,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-20T08:55:00.000Z",
+      "fi": "2027-05-20T09:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 224,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-20T09:35:00.000Z",
+      "fi": "2027-05-20T09:55:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 461,
+      "pacient": "P006",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-21T07:00:00.000Z",
+      "fi": "2027-05-21T09:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 462,
+      "pacient": "P006",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-21T09:05:00.000Z",
+      "fi": "2027-05-21T09:25:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 362,
+      "pacient": "P008",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-26T06:00:00.000Z",
+      "fi": "2027-05-26T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 363,
+      "pacient": "P008",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-26T07:00:00.000Z",
+      "fi": "2027-05-26T07:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 364,
+      "pacient": "P008",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-05-26T07:50:00.000Z",
+      "fi": "2027-05-26T09:05:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 365,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-26T09:20:00.000Z",
+      "fi": "2027-05-26T09:40:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 314,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Constants i extracció",
+      "inici": "2027-05-27T06:00:00.000Z",
+      "fi": "2027-05-27T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 366,
+      "pacient": "P008",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 12",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-27T06:00:00.000Z",
+      "fi": "2027-05-27T08:00:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 315,
+      "pacient": "P007",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-05-27T07:00:00.000Z",
+      "fi": "2027-05-27T07:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 316,
+      "pacient": "P007",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-05-27T07:50:00.000Z",
+      "fi": "2027-05-27T09:05:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 367,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-27T08:05:00.000Z",
+      "fi": "2027-05-27T08:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 317,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-05-27T09:20:00.000Z",
+      "fi": "2027-05-27T09:40:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 318,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-05-28T06:00:00.000Z",
+      "fi": "2027-05-28T08:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 319,
+      "pacient": "P007",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-05-28T08:05:00.000Z",
+      "fi": "2027-05-28T08:25:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 124,
+      "pacient": "P009",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Constants i extracció",
+      "inici": "2027-06-01T06:00:00.000Z",
+      "fi": "2027-06-01T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 125,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-06-01T06:35:00.000Z",
+      "fi": "2027-06-01T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 126,
+      "pacient": "P009",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-06-01T07:25:00.000Z",
+      "fi": "2027-06-01T08:40:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 127,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-06-01T08:55:00.000Z",
+      "fi": "2027-06-01T09:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 128,
+      "pacient": "P009",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-06-02T07:30:00.000Z",
+      "fi": "2027-06-02T09:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 129,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-06-02T09:35:00.000Z",
+      "fi": "2027-06-02T09:55:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 33,
+      "pacient": "P001",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 16",
+      "activitat": "Constants i extracció",
+      "inici": "2027-06-03T06:00:00.000Z",
+      "fi": "2027-06-03T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 177,
+      "pacient": "P002",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 16",
+      "activitat": "Constants i extracció",
+      "inici": "2027-06-03T06:40:00.000Z",
+      "fi": "2027-06-03T07:10:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 34,
+      "pacient": "P001",
+      "especialista": null,
+      "visita": "Setmana 16",
+      "activitat": "RM cerebral",
+      "inici": "2027-06-03T06:45:00.000Z",
+      "fi": "2027-06-03T07:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 410,
+      "pacient": "P010",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 12",
+      "activitat": "Constants i extracció",
+      "inici": "2027-06-03T07:00:00.000Z",
+      "fi": "2027-06-03T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 178,
+      "pacient": "P002",
+      "especialista": null,
+      "visita": "Setmana 16",
+      "activitat": "RM cerebral",
+      "inici": "2027-06-03T07:45:00.000Z",
+      "fi": "2027-06-03T08:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 35,
+      "pacient": "P001",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-06-03T07:50:00.000Z",
+      "fi": "2027-06-03T08:35:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 411,
+      "pacient": "P010",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-06-03T08:45:00.000Z",
+      "fi": "2027-06-03T09:30:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 179,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-06-03T08:50:00.000Z",
+      "fi": "2027-06-03T09:35:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 412,
+      "pacient": "P010",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-06-03T09:35:00.000Z",
+      "fi": "2027-06-03T10:50:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 413,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 12",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-06-03T11:05:00.000Z",
+      "fi": "2027-06-03T11:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 414,
+      "pacient": "P010",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 12",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-06-04T06:00:00.000Z",
+      "fi": "2027-06-04T08:00:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 36,
+      "pacient": "P001",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-06-04T08:00:00.000Z",
+      "fi": "2027-06-04T08:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 37,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-06-04T08:25:00.000Z",
+      "fi": "2027-06-04T10:25:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 180,
+      "pacient": "P002",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-06-04T08:30:00.000Z",
+      "fi": "2027-06-04T08:50:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 181,
+      "pacient": "P002",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 16",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-06-04T08:55:00.000Z",
+      "fi": "2027-06-04T10:55:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 415,
+      "pacient": "P010",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 12",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-06-04T09:00:00.000Z",
+      "fi": "2027-06-04T09:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 38,
+      "pacient": "P001",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-06-04T10:30:00.000Z",
+      "fi": "2027-06-04T10:50:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 182,
+      "pacient": "P002",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-06-04T11:00:00.000Z",
+      "fi": "2027-06-04T11:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 273,
+      "pacient": "P004",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Constants i extracció",
+      "inici": "2027-06-08T06:00:00.000Z",
+      "fi": "2027-06-08T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 274,
+      "pacient": "P004",
+      "especialista": null,
+      "visita": "Setmana 16",
+      "activitat": "RM cerebral",
+      "inici": "2027-06-08T06:45:00.000Z",
+      "fi": "2027-06-08T07:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 275,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-06-08T07:50:00.000Z",
+      "fi": "2027-06-08T08:35:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 276,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-06-09T06:00:00.000Z",
+      "fi": "2027-06-09T06:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 277,
+      "pacient": "P004",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-06-09T07:30:00.000Z",
+      "fi": "2027-06-09T09:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 278,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-06-09T09:35:00.000Z",
+      "fi": "2027-06-09T09:55:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 82,
+      "pacient": "P003",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 16",
+      "activitat": "Constants i extracció",
+      "inici": "2027-06-10T06:00:00.000Z",
+      "fi": "2027-06-10T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 83,
+      "pacient": "P003",
+      "especialista": null,
+      "visita": "Setmana 16",
+      "activitat": "RM cerebral",
+      "inici": "2027-06-10T06:45:00.000Z",
+      "fi": "2027-06-10T07:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 84,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-06-10T08:00:00.000Z",
+      "fi": "2027-06-10T08:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 85,
+      "pacient": "P003",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-06-11T07:00:00.000Z",
+      "fi": "2027-06-11T07:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 86,
+      "pacient": "P003",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-06-11T07:25:00.000Z",
+      "fi": "2027-06-11T09:25:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 87,
+      "pacient": "P003",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-06-11T09:30:00.000Z",
+      "fi": "2027-06-11T09:50:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 225,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Constants i extracció",
+      "inici": "2027-06-15T06:00:00.000Z",
+      "fi": "2027-06-15T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 226,
+      "pacient": "P005",
+      "especialista": null,
+      "visita": "Setmana 16",
+      "activitat": "RM cerebral",
+      "inici": "2027-06-15T06:45:00.000Z",
+      "fi": "2027-06-15T07:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 227,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-06-15T07:50:00.000Z",
+      "fi": "2027-06-15T08:35:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 228,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-06-17T06:00:00.000Z",
+      "fi": "2027-06-17T06:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 463,
+      "pacient": "P006",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 16",
+      "activitat": "Constants i extracció",
+      "inici": "2027-06-17T06:00:00.000Z",
+      "fi": "2027-06-17T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 229,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-06-17T06:25:00.000Z",
+      "fi": "2027-06-17T08:25:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 464,
+      "pacient": "P006",
+      "especialista": null,
+      "visita": "Setmana 16",
+      "activitat": "RM cerebral",
+      "inici": "2027-06-17T06:45:00.000Z",
+      "fi": "2027-06-17T07:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 465,
+      "pacient": "P006",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-06-17T07:50:00.000Z",
+      "fi": "2027-06-17T08:35:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 230,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-06-17T08:30:00.000Z",
+      "fi": "2027-06-17T08:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 466,
+      "pacient": "P006",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-06-18T07:00:00.000Z",
+      "fi": "2027-06-18T07:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 467,
+      "pacient": "P006",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-06-18T07:25:00.000Z",
+      "fi": "2027-06-18T09:25:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 468,
+      "pacient": "P006",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-06-18T09:30:00.000Z",
+      "fi": "2027-06-18T09:50:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 368,
+      "pacient": "P008",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Constants i extracció",
+      "inici": "2027-06-23T06:00:00.000Z",
+      "fi": "2027-06-23T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 370,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-06-23T07:00:00.000Z",
+      "fi": "2027-06-23T07:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 320,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Constants i extracció",
+      "inici": "2027-06-25T06:00:00.000Z",
+      "fi": "2027-06-25T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 322,
+      "pacient": "P007",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-06-25T07:00:00.000Z",
+      "fi": "2027-06-25T07:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 130,
+      "pacient": "P009",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Constants i extracció",
+      "inici": "2027-06-29T06:00:00.000Z",
+      "fi": "2027-06-29T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 131,
+      "pacient": "P009",
+      "especialista": null,
+      "visita": "Setmana 16",
+      "activitat": "RM cerebral",
+      "inici": "2027-06-29T06:45:00.000Z",
+      "fi": "2027-06-29T07:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 369,
+      "pacient": "P008",
+      "especialista": null,
+      "visita": "Setmana 16",
+      "activitat": "RM cerebral",
+      "inici": "2027-06-29T07:45:00.000Z",
+      "fi": "2027-06-29T08:35:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 132,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-06-29T07:50:00.000Z",
+      "fi": "2027-06-29T08:35:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 133,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-06-30T06:30:00.000Z",
+      "fi": "2027-06-30T06:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 371,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-06-30T07:00:00.000Z",
+      "fi": "2027-06-30T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 134,
+      "pacient": "P009",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-06-30T08:00:00.000Z",
+      "fi": "2027-06-30T10:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 135,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-06-30T10:05:00.000Z",
+      "fi": "2027-06-30T10:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 39,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-01T06:00:00.000Z",
+      "fi": "2027-07-01T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 183,
+      "pacient": "P002",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 20",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-01T06:00:00.000Z",
+      "fi": "2027-07-01T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 321,
+      "pacient": "P007",
+      "especialista": null,
+      "visita": "Setmana 16",
+      "activitat": "RM cerebral",
+      "inici": "2027-07-01T06:00:00.000Z",
+      "fi": "2027-07-01T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 40,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-01T06:35:00.000Z",
+      "fi": "2027-07-01T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 416,
+      "pacient": "P010",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-01T06:40:00.000Z",
+      "fi": "2027-07-01T07:10:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 41,
+      "pacient": "P001",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 20",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-01T07:25:00.000Z",
+      "fi": "2027-07-01T07:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 417,
+      "pacient": "P010",
+      "especialista": null,
+      "visita": "Setmana 16",
+      "activitat": "RM cerebral",
+      "inici": "2027-07-01T07:25:00.000Z",
+      "fi": "2027-07-01T08:15:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 184,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-01T07:30:00.000Z",
+      "fi": "2027-07-01T08:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 42,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-01T07:50:00.000Z",
+      "fi": "2027-07-01T09:50:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 185,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-01T08:25:00.000Z",
+      "fi": "2027-07-01T08:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 186,
+      "pacient": "P002",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 20",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-01T08:50:00.000Z",
+      "fi": "2027-07-01T10:50:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 418,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 16",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-01T08:55:00.000Z",
+      "fi": "2027-07-01T09:40:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 43,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-01T09:55:00.000Z",
+      "fi": "2027-07-01T10:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 187,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-01T10:55:00.000Z",
+      "fi": "2027-07-01T11:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 323,
+      "pacient": "P007",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-02T07:00:00.000Z",
+      "fi": "2027-07-02T07:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 324,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-02T07:25:00.000Z",
+      "fi": "2027-07-02T09:25:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 372,
+      "pacient": "P008",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 16",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-02T07:30:00.000Z",
+      "fi": "2027-07-02T09:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 419,
+      "pacient": "P010",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-02T07:30:00.000Z",
+      "fi": "2027-07-02T07:50:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 325,
+      "pacient": "P007",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-02T09:30:00.000Z",
+      "fi": "2027-07-02T09:50:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 420,
+      "pacient": "P010",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 16",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-02T09:40:00.000Z",
+      "fi": "2027-07-02T11:40:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 373,
+      "pacient": "P008",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-02T10:00:00.000Z",
+      "fi": "2027-07-02T10:20:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 421,
+      "pacient": "P010",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 16",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-02T11:45:00.000Z",
+      "fi": "2027-07-02T12:05:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 279,
+      "pacient": "P004",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 20",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-06T06:00:00.000Z",
+      "fi": "2027-07-06T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 280,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-06T07:00:00.000Z",
+      "fi": "2027-07-06T07:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 281,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-06T07:55:00.000Z",
+      "fi": "2027-07-06T08:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 282,
+      "pacient": "P004",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-06T08:20:00.000Z",
+      "fi": "2027-07-06T10:20:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 283,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-06T10:25:00.000Z",
+      "fi": "2027-07-06T10:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 88,
+      "pacient": "P003",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-08T06:00:00.000Z",
+      "fi": "2027-07-08T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 89,
+      "pacient": "P003",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 20",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-08T07:00:00.000Z",
+      "fi": "2027-07-08T07:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 90,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-08T08:00:00.000Z",
+      "fi": "2027-07-08T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 91,
+      "pacient": "P003",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-08T08:25:00.000Z",
+      "fi": "2027-07-08T10:25:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 92,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-08T10:30:00.000Z",
+      "fi": "2027-07-08T10:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 231,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-13T07:00:00.000Z",
+      "fi": "2027-07-13T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 232,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-13T07:35:00.000Z",
+      "fi": "2027-07-13T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 233,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-13T08:30:00.000Z",
+      "fi": "2027-07-13T08:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 234,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-13T08:55:00.000Z",
+      "fi": "2027-07-13T10:55:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 235,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-13T11:00:00.000Z",
+      "fi": "2027-07-13T11:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 469,
+      "pacient": "P006",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-15T07:00:00.000Z",
+      "fi": "2027-07-15T07:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 470,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-15T07:35:00.000Z",
+      "fi": "2027-07-15T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 471,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-15T08:30:00.000Z",
+      "fi": "2027-07-15T08:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 472,
+      "pacient": "P006",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-16T06:00:00.000Z",
+      "fi": "2027-07-16T08:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 473,
+      "pacient": "P006",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 20",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-16T08:05:00.000Z",
+      "fi": "2027-07-16T08:25:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 374,
+      "pacient": "P008",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-21T06:30:00.000Z",
+      "fi": "2027-07-21T07:00:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 375,
+      "pacient": "P008",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 20",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-21T07:05:00.000Z",
+      "fi": "2027-07-21T07:50:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 376,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-21T08:00:00.000Z",
+      "fi": "2027-07-21T08:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 377,
+      "pacient": "P008",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-21T08:25:00.000Z",
+      "fi": "2027-07-21T10:25:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 378,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-21T10:30:00.000Z",
+      "fi": "2027-07-21T10:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 326,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-22T06:00:00.000Z",
+      "fi": "2027-07-22T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 327,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-22T06:35:00.000Z",
+      "fi": "2027-07-22T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 328,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-22T07:30:00.000Z",
+      "fi": "2027-07-22T07:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 329,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-22T07:55:00.000Z",
+      "fi": "2027-07-22T09:55:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 330,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-22T10:00:00.000Z",
+      "fi": "2027-07-22T10:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 44,
+      "pacient": "P001",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 24",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-26T06:00:00.000Z",
+      "fi": "2027-07-26T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 188,
+      "pacient": "P002",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 24",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-26T06:00:00.000Z",
+      "fi": "2027-07-26T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 47,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-26T06:35:00.000Z",
+      "fi": "2027-07-26T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 48,
+      "pacient": "P001",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-07-26T07:25:00.000Z",
+      "fi": "2027-07-26T08:40:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 190,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-26T07:30:00.000Z",
+      "fi": "2027-07-26T08:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 191,
+      "pacient": "P002",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-07-26T08:50:00.000Z",
+      "fi": "2027-07-26T10:05:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 45,
+      "pacient": "P001",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "RM cerebral",
+      "inici": "2027-07-27T06:00:00.000Z",
+      "fi": "2027-07-27T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 136,
+      "pacient": "P009",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-27T06:00:00.000Z",
+      "fi": "2027-07-27T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 137,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-27T07:30:00.000Z",
+      "fi": "2027-07-27T08:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 138,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-27T08:25:00.000Z",
+      "fi": "2027-07-27T08:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 139,
+      "pacient": "P009",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-27T08:50:00.000Z",
+      "fi": "2027-07-27T10:50:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 140,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-27T10:55:00.000Z",
+      "fi": "2027-07-27T11:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 46,
+      "pacient": "P001",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "PET tau",
+      "inici": "2027-07-28T06:00:00.000Z",
+      "fi": "2027-07-28T08:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 49,
+      "pacient": "P001",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-28T08:15:00.000Z",
+      "fi": "2027-07-28T08:35:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 189,
+      "pacient": "P002",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "RM cerebral",
+      "inici": "2027-07-29T06:00:00.000Z",
+      "fi": "2027-07-29T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 422,
+      "pacient": "P010",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Constants i extracció",
+      "inici": "2027-07-29T06:00:00.000Z",
+      "fi": "2027-07-29T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 423,
+      "pacient": "P010",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 20",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-07-29T07:00:00.000Z",
+      "fi": "2027-07-29T07:45:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 192,
+      "pacient": "P002",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-29T07:05:00.000Z",
+      "fi": "2027-07-29T07:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 424,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Validació elegibilitat / autorització simulada",
+      "inici": "2027-07-29T07:50:00.000Z",
+      "fi": "2027-07-29T08:10:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 425,
+      "pacient": "P010",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 20",
+      "activitat": "Administració i observació simulades",
+      "inici": "2027-07-29T08:15:00.000Z",
+      "fi": "2027-07-29T10:15:00.000Z",
+      "recursos": [
+        "INF01",
+        "CAD01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 426,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 20",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-07-29T10:20:00.000Z",
+      "fi": "2027-07-29T10:40:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 284,
+      "pacient": "P004",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 24",
+      "activitat": "Constants i extracció",
+      "inici": "2027-08-02T06:00:00.000Z",
+      "fi": "2027-08-02T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 286,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-08-02T08:00:00.000Z",
+      "fi": "2027-08-02T08:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 287,
+      "pacient": "P004",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-08-02T08:50:00.000Z",
+      "fi": "2027-08-02T10:05:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 285,
+      "pacient": "P004",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "RM cerebral",
+      "inici": "2027-08-03T06:00:00.000Z",
+      "fi": "2027-08-03T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 93,
+      "pacient": "P003",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 24",
+      "activitat": "Constants i extracció",
+      "inici": "2027-08-03T06:30:00.000Z",
+      "fi": "2027-08-03T07:00:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 288,
+      "pacient": "P004",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-08-03T07:05:00.000Z",
+      "fi": "2027-08-03T07:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 94,
+      "pacient": "P003",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "RM cerebral",
+      "inici": "2027-08-03T07:15:00.000Z",
+      "fi": "2027-08-03T08:05:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 96,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-08-03T08:20:00.000Z",
+      "fi": "2027-08-03T09:05:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 97,
+      "pacient": "P003",
+      "especialista": "Neuropsicologia 2",
+      "visita": "Setmana 24",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-08-03T09:10:00.000Z",
+      "fi": "2027-08-03T10:25:00.000Z",
+      "recursos": [
+        "NPS02",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 95,
+      "pacient": "P003",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "PET tau",
+      "inici": "2027-08-04T06:00:00.000Z",
+      "fi": "2027-08-04T08:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 98,
+      "pacient": "P003",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-08-04T08:15:00.000Z",
+      "fi": "2027-08-04T08:35:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 236,
+      "pacient": "P005",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 24",
+      "activitat": "Constants i extracció",
+      "inici": "2027-08-09T06:00:00.000Z",
+      "fi": "2027-08-09T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 474,
+      "pacient": "P006",
+      "especialista": "Infermeria 2",
+      "visita": "Setmana 24",
+      "activitat": "Constants i extracció",
+      "inici": "2027-08-09T06:00:00.000Z",
+      "fi": "2027-08-09T06:30:00.000Z",
+      "recursos": [
+        "INF02",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 240,
+      "pacient": "P005",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-08-09T07:00:00.000Z",
+      "fi": "2027-08-09T08:15:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 239,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-08-09T08:30:00.000Z",
+      "fi": "2027-08-09T09:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 476,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-08-09T09:25:00.000Z",
+      "fi": "2027-08-09T10:10:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 477,
+      "pacient": "P006",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-08-09T10:15:00.000Z",
+      "fi": "2027-08-09T11:30:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 237,
+      "pacient": "P005",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "RM cerebral",
+      "inici": "2027-08-10T06:00:00.000Z",
+      "fi": "2027-08-10T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 475,
+      "pacient": "P006",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "RM cerebral",
+      "inici": "2027-08-10T07:00:00.000Z",
+      "fi": "2027-08-10T07:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 478,
+      "pacient": "P006",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-08-10T08:05:00.000Z",
+      "fi": "2027-08-10T08:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 238,
+      "pacient": "P005",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "PET tau",
+      "inici": "2027-08-13T06:00:00.000Z",
+      "fi": "2027-08-13T08:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 331,
+      "pacient": "P007",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 24",
+      "activitat": "Constants i extracció",
+      "inici": "2027-08-16T06:00:00.000Z",
+      "fi": "2027-08-16T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 241,
+      "pacient": "P005",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-08-16T06:30:00.000Z",
+      "fi": "2027-08-16T06:50:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 333,
+      "pacient": "P007",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-08-16T07:00:00.000Z",
+      "fi": "2027-08-16T07:45:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 334,
+      "pacient": "P007",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-08-16T07:50:00.000Z",
+      "fi": "2027-08-16T09:05:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 379,
+      "pacient": "P008",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 24",
+      "activitat": "Constants i extracció",
+      "inici": "2027-08-17T06:00:00.000Z",
+      "fi": "2027-08-17T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 382,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-08-17T06:35:00.000Z",
+      "fi": "2027-08-17T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 383,
+      "pacient": "P008",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-08-17T07:25:00.000Z",
+      "fi": "2027-08-17T08:40:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 381,
+      "pacient": "P008",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "PET tau",
+      "inici": "2027-08-18T06:00:00.000Z",
+      "fi": "2027-08-18T08:00:00.000Z",
+      "recursos": [
+        "PET01",
+        "PET_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 141,
+      "pacient": "P009",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 24",
+      "activitat": "Constants i extracció",
+      "inici": "2027-08-23T06:00:00.000Z",
+      "fi": "2027-08-23T06:30:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 143,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-08-23T06:35:00.000Z",
+      "fi": "2027-08-23T07:20:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 427,
+      "pacient": "P010",
+      "especialista": "Infermeria 1",
+      "visita": "Setmana 24",
+      "activitat": "Constants i extracció",
+      "inici": "2027-08-23T06:40:00.000Z",
+      "fi": "2027-08-23T07:10:00.000Z",
+      "recursos": [
+        "INF01",
+        "BOX02"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 144,
+      "pacient": "P009",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-08-23T07:25:00.000Z",
+      "fi": "2027-08-23T08:40:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 429,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Visita neurològica i revisió clínica",
+      "inici": "2027-08-23T07:30:00.000Z",
+      "fi": "2027-08-23T08:15:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 430,
+      "pacient": "P010",
+      "especialista": "Neuropsicologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Avaluació neuropsicològica",
+      "inici": "2027-08-23T08:50:00.000Z",
+      "fi": "2027-08-23T10:05:00.000Z",
+      "recursos": [
+        "NPS01",
+        "NPSALA01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 142,
+      "pacient": "P009",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "RM cerebral",
+      "inici": "2027-08-24T06:00:00.000Z",
+      "fi": "2027-08-24T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 380,
+      "pacient": "P008",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "RM cerebral",
+      "inici": "2027-08-24T07:00:00.000Z",
+      "fi": "2027-08-24T07:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 145,
+      "pacient": "P009",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-08-24T07:05:00.000Z",
+      "fi": "2027-08-24T07:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 428,
+      "pacient": "P010",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "RM cerebral",
+      "inici": "2027-08-24T08:00:00.000Z",
+      "fi": "2027-08-24T08:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 384,
+      "pacient": "P008",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-08-24T08:05:00.000Z",
+      "fi": "2027-08-24T08:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 431,
+      "pacient": "P010",
+      "especialista": "Neurologia 1",
+      "visita": "Setmana 24",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-08-24T09:05:00.000Z",
+      "fi": "2027-08-24T09:25:00.000Z",
+      "recursos": [
+        "NEU01",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 332,
+      "pacient": "P007",
+      "especialista": null,
+      "visita": "Setmana 24",
+      "activitat": "RM cerebral",
+      "inici": "2027-08-26T06:00:00.000Z",
+      "fi": "2027-08-26T06:50:00.000Z",
+      "recursos": [
+        "RM01",
+        "RM_SALA"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    },
+    {
+      "id": 335,
+      "pacient": "P007",
+      "especialista": "Neurologia 2",
+      "visita": "Setmana 24",
+      "activitat": "Tancament de visita i revisió",
+      "inici": "2027-08-26T07:05:00.000Z",
+      "fi": "2027-08-26T07:25:00.000Z",
+      "recursos": [
+        "NEU02",
+        "CON01"
+      ],
+      "estat": "PENDENTDECONFIRMAR"
+    }
+  ],
+  "noAssignades": [],
+  "d0Planificats": {
+    "1": "2027-02-18",
+    "2": "2027-02-18",
+    "3": "2027-02-25",
+    "4": "2027-02-23",
+    "5": "2027-03-02",
+    "6": "2027-03-04",
+    "7": "2027-03-11",
+    "8": "2027-03-10",
+    "9": "2027-03-16",
+    "10": "2027-03-18"
+  },
+  "conflictes": []
+}
