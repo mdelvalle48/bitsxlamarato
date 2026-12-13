@@ -23,7 +23,15 @@ function dt(hora: number, minut: number = 0, dia: number = 15): Date {
 function crearPacient(nom: string): Pacient {
     const id = nextId++;
     const protocol = new Protocol(1, "Protocol Base", 30);
-    const p = new Pacient(id, nom, `${nom.toLowerCase().replace(/\s+/g, ".")}@pacient.cat`, `H-${id}`, protocol);
+    const p = new Pacient(
+        id,
+        nom,
+        `${nom.toLowerCase().replace(/\s+/g, ".")}@pacient.cat`,
+        protocol,
+        false,
+        false,
+        []
+    );
     registrePacients.set(id, p);
     return p;
 }
