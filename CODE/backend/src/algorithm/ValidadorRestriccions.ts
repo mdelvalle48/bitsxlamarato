@@ -205,7 +205,7 @@ export function compleixDescans(cita: Cita, cites: Cita[]): boolean {
 }
 
 // R07: exactament un recurs per grup; el professional no es reserva dos cops.
-export function recursosCompatibles(cita: Cita, gestor: GestorDisponibilitats): ResultatValidacio {
+export function recursosCompatibles(cita: Cita, gestor: GestorDisponibilitats, comprovarCalendariRecursos = true): ResultatValidacio {
     const necessaris = [...cita.getActivitat().getRecursosNecessaris()];
     const recursos = cita.getRecursos();
     if (recursos.length !== necessaris.length || new Set(recursos.map(r => r.getId())).size !== recursos.length) {
@@ -236,7 +236,7 @@ export function recursosCompatibles(cita: Cita, gestor: GestorDisponibilitats): 
         }
     }
     for (const recurs of recursos) {
-        if (!gestor.estaDisponible("REC:" + recurs.getId(), cita.getDataHoraInici(), fiReserva)) {
+        if (comprovarCalendariRecursos && !gestor.estaDisponible("REC:" + recurs.getId(), cita.getDataHoraInici(), fiReserva)) {
             return error(`Recurs no disponible: ${recurs.getId()}`);
         }
     }

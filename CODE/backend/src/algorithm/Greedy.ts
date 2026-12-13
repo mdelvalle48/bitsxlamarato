@@ -9,7 +9,7 @@ import { FranjaHoraria } from "../disponibilitat/FranjaHoraria";
 import { GestorDisponibilitats } from "../disponibilitat/GestorDisponibilitats";
 import { disponibilitatPactient as DisponibilitatPacient } from "../disponibilitat/DisponibilitatPacient";
 import { TascaPendent, ResultatPlanificacio } from "./TipusPlanificacio";
-import { IdsNeuroRuta, ContextValidacio, configurarRequisitsNeuroRuta, activitatAplicable, buscarCita, validarCita, dinsFinestra, compleixRequisits, visitaAnteriorTancada, compleixLimitDiari, compleixDescans, conflicteRecursos, pacientDisponible, dataResultatDisponible } from "./ValidadorRestriccions";
+import { IdsNeuroRuta, ContextValidacio, configurarRequisitsNeuroRuta, activitatAplicable, buscarCita, validarCita, dinsFinestra, compleixRequisits, visitaAnteriorTancada, compleixLimitDiari, compleixDescans, conflicteRecursos, pacientDisponible, dataResultatDisponible, recursosCompatibles } from "./ValidadorRestriccions";
 
 const M = 60000;
 const PROFESSIONALS = new Set([TipusRecurs.NEU, TipusRecurs.ENF, TipusRecurs.NPS]);
@@ -38,23 +38,62 @@ export class Greedy {
     getCites() { return this.cites; }
     getPendents() { return this.pendents; }
 
-    public planificar(ids: IdsNeuroRuta = IDS_NEURO_RUTA,
-        iniciPlanificacio = new Date(2027,0,31),
-        permetrePrioritzarConfirmades = false): ResultatPlanificacio {
-        for (const p of this.pacients) this.gestor.assegurarDisponibilitatCompleta(p);
-        for (const e of this.especialistes) this.gestor.assegurarDisponibilitatCompleta(e);
-        const primera = this.planificarIntern(ids,iniciPlanificacio,false);
-        if (!permetrePrioritzarConfirmades || (primera.noAssignades.length === 0 && primera.conflictes.length === 0)) {
-            this.cites = [...primera.cites];
-            return primera;
-        }
-        const segona = this.planificarIntern(ids,iniciPlanificacio,true);
-        const score = (r:ResultatPlanificacio) => [r.conflictes.filter(x=>x.includes('Cita inicial')).length,
-            r.noAssignades.filter(x=>x.tasca.getObligatoria()).length,r.noAssignades.length,r.conflictes.length];
-        const resultat = this.millor(score(segona),score(primera)) ? segona : primera;
-        this.cites = [...resultat.cites]; this.pendents = resultat.noAssignades.map(x=>x.tasca);
-        return resultat;
+    public planificar(
+    ids: IdsNeuroRuta = IDS_NEURO_RUTA,
+    iniciPlanificacio = new Date(2027, 0, 31),
+    permetrePrioritzarConfirmades = true
+): ResultatPlanificacio {
+
+    for (const p of this.pacients) {
+        this.gestor.assegurarDisponibilitatCompleta(p);
     }
+
+    for (const e of this.especialistes) {
+        this.gestor.assegurarDisponibilitatCompleta(e);
+    }
+
+    const primera = this.planificarIntern(
+        ids,
+        iniciPlanificacio,
+        permetrePrioritzarConfirmades
+    );
+
+    let resultat = primera;
+
+    if (
+        permetrePrioritzarConfirmades &&
+        (primera.noAssignades.length ||
+         primera.conflictes.length)
+    ) {
+        const segona = this.planificarIntern(
+            ids,
+            iniciPlanificacio,
+            false
+        );
+
+        const score = (r: ResultatPlanificacio) => [
+            r.conflictes.filter(x =>
+                x.includes("Cita inicial")
+            ).length,
+
+            r.noAssignades.filter(x =>
+                x.tasca.getObligatoria()
+            ).length,
+
+            r.noAssignades.length,
+            r.conflictes.length
+        ];
+
+        if (this.millor(score(segona), score(primera))) {
+            resultat = segona;
+        }
+    }
+
+    this.cites = [...resultat.cites];
+    this.pendents = resultat.noAssignades.map(x => x.tasca);
+
+    return resultat;
+}
     private planificarIntern(ids: IdsNeuroRuta, iniciPlanificacio: Date, confirmadesPrimer: boolean): ResultatPlanificacio {
         // Cada execució parteix de les mateixes cites i disponibilitats originals.
         this.cites = this.inicials.filter(activa);
@@ -73,7 +112,7 @@ export class Greedy {
             return this.gestor.minutsDisponiblesPacient(p.getId(), finestres);
         };
         const disponibilitat = new Map(this.pacients.map(p => [p.getId(), minuts(p)]));
-        const fixades = (p:Pacient) => this.inicials.filter(c=>activa(c)&&c.getPacient().getId()===p.getId()).length;
+        const fixades = (p:Pacient) => this.inicials.filter(c=>(c.getEstat()===EstatCita.CONFIRMADA || c.getEstat()===EstatCita.COMPLETADA) && c.getPacient().getId()===p.getId()).length;
         const ordenats = this.pacients.filter(p => p.getActive()).sort((a,b) =>
             (confirmadesPrimer ? fixades(b)-fixades(a) : 0) || disponibilitat.get(a.getId())!-disponibilitat.get(b.getId())! || a.getId()-b.getId());
         let properId = Math.max(0,...this.inicials.map(c=>c.getId()))+1;
@@ -142,7 +181,8 @@ export class Greedy {
             if(!dinsFinestra(c,ctx) || !activitatAplicable(p,c.getVisita(),c.getActivitat(),ids) ||
                !compleixRequisits(c,altres,ids).valid || !visitaAnteriorTancada(c,altres,ids) ||
                !compleixLimitDiari(c,altres,disp.getMaxMinActiusDia()) || !compleixDescans(c,altres) ||
-               !pacientDisponible(c,this.gestor) || conflicteRecursos(c,altres)) errors.push(`Cita inicial ${c.getId()} incompatible amb el pla`);
+               !pacientDisponible(c,this.gestor) || conflicteRecursos(c,altres) ||
+                (c.getEstat() !== EstatCita.COMPLETADA && !recursosCompatibles(c,this.gestor,false).valid)) errors.push(`Cita inicial ${c.getId()} incompatible amb el pla`);
         }
         const oblig=noAssignades.filter(n=>n.tasca.getObligatoria()).length;
         const diesPresencials=new Set(base.filter(c=>c.getPacient().getId()===p.getId()).map(c=>+dia(c.getDataHoraInici()))).size;
