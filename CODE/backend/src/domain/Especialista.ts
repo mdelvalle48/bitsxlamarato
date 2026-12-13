@@ -13,11 +13,11 @@ export class Especialista extends Usuari {
         this.recurs = recurs;
     }
 
-    private getEspecialistaDe(): TipusActivitat {
+    public getEspecialistaDe(): TipusActivitat {
         return this.especialistaDe;
     }
 
-    private getIdRecurs(): Recurs {
+    public getRecurs(): Recurs {
         return this.recurs;
     }
 }

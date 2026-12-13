@@ -8,7 +8,7 @@ export class GestorDisponibilitats {
         this.disponibilitats = new Map();
     }
 
-
+        
     obtenirFranges(id: string): FranjaHoraria[]{
         //return FranjaHoraria[];
     }

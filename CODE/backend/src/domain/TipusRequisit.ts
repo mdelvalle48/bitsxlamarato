@@ -1,0 +1,5 @@
+export enum TipusRequisit {
+    ACTIVITAT_COMPLETADA,
+    RESULTAT_DISPONIBLE,
+    DIES_DIFERENTS
+}

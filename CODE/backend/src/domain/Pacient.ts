@@ -5,6 +5,8 @@ export class Pacient extends Usuari {
     
     private numHistorial: string;
     private protocol: Protocol;
+    private acceptaTau: boolean;
+    private elegibleTau: boolean;
 
     constructor(id: number, name: string, email: string, numHistorial: string, protocol: Protocol){
         super(id, name, email);
@@ -16,6 +18,15 @@ export class Pacient extends Usuari {
         return this.numHistorial;
     }
 
+    public getProtocol(): Protocol {
+        return this.protocol;
+    }
 
-    
+    public getAcceptaTau(): boolean {
+        return this.acceptaTau;
+    }
+
+    public getElegibleTau(): boolean {
+        return this.elegibleTau;
+    }
 }

@@ -25,5 +25,35 @@ export class Activitat {
         this.diesEsperaResultats = diesEsperaResultats;
     }
 
-    //getters i setters
+    public getId(): number {
+        return this.id;
+    }
+
+    public getName(): string {
+        return this.name;
+    }
+
+    public getDescripcio(): string {
+        return this.descripcio;
+    }
+
+    public getDurada(): number {
+        return this.durada;
+    }
+
+    public getDescansPosterior(): number {
+        return this.descansPosterior;
+    }
+
+    public getTipus(): TipusActivitat {
+        return this.tipus;
+    }
+
+    public getRecursosNecessaris(): TipusRecurs[] {
+        return this.recursosNecessaris;
+    }
+
+    public getDiesEsperaResultats(): number {
+        return this.diesEsperaResultats;
+    }
 }

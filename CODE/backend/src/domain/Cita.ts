@@ -32,7 +32,7 @@ export class Cita {
     private dataHoraInici: Date;
     private estat: EstatCita;
 
-    constructor(id: number, pacient: Pacient, especialista: Especialista, activitat: Activitat,
+    constructor(id: number, pacient: Pacient, especialista: Especialista | null, activitat: Activitat,
         visita: Visita, recursos: Recurs [], dataHoraInici: Date, estat: EstatCita){
 
         this.id = id;
@@ -81,6 +81,18 @@ export class Cita {
     setEstat(estat: EstatCita): void{
         this.estat = estat;
     }
+    
+    public getDataHoraFi(): Date {
+        return new Date(
+            this.dataHoraInici.getTime() +
+            this.activitat.getDurada() * 60000
+        );
+    }
 
+    public reprogramar( dataHoraInici: Date, recursos: Recurs[], especialista: Especialista | null): void {
+        this.dataHoraInici = dataHoraInici;
+        this.recursos = recursos;
+        this.especialista = especialista;
+    }
 
 }

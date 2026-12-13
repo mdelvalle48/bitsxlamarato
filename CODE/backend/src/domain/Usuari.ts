@@ -19,4 +19,12 @@ export abstract class Usuari {
     public getName(): string {
         return this.name;
     }
+
+    public getEmail(): string {
+        return this.email;
+    }
+
+    public getActive(): boolean {
+        return this.active;
+    }
 }

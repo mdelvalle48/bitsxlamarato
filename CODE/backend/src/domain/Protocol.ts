@@ -6,23 +6,25 @@ export class Protocol {
     private codi: number;
     private name: string;
     private durada: number;
-    private pacient: Pacient;
     private visitas: Visita[];
 
-    constructor(id: number, name: string, durada: number, pacient: Pacient, visitas: Visita[] = []) {
+    constructor (id: number, name: string, durada: number, visitas: Visita[] = []) {
         this.codi = id;
         this.name = name;
         this.durada = durada;
-        this.pacient = pacient;
         this.visitas = visitas;
     }
 
-    public getPacient(): Pacient {
-        return this.pacient;
+    public getCodi(): number {
+        return this.codi;
     }
-    
-    public setPacient(pacient: Pacient): void {
-        this.pacient = pacient;
+
+    public getName(): string {
+        return this.name;
+    }
+
+    public getDurada(): number {
+        return this.durada;
     }
     
     public getVisitas(): Visita[] {
