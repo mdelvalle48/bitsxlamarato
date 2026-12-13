@@ -5,9 +5,9 @@ import { Recurs } from "./Recurs";
 export class Especialista extends Usuari {
 
     private especialistaDe: TipusActivitat;
-    private recurs: Recurs;
+    private recurs: Recurs [];
     
-    constructor(id: number, name: string, email: string, especialistaDe: TipusActivitat, recurs: Recurs){
+    constructor(id: number, name: string, email: string, especialistaDe: TipusActivitat, recurs: Recurs []){
         super(id, name, email);
         this.especialistaDe = especialistaDe;
         this.recurs = recurs;
@@ -17,7 +17,7 @@ export class Especialista extends Usuari {
         return this.especialistaDe;
     }
 
-    public getRecurs(): Recurs {
+    public getRecurs(): Recurs [] {
         return this.recurs;
     }
 }
