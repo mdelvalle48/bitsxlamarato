@@ -5,9 +5,9 @@ export class Recurs {
     private id: string;
     private name: string;
     private tipus: TipusRecurs;
-    private edifici: number;
+    private edifici: string;
     
-    constructor(id: string, name: string, tipus: TipusRecurs, edifici: number, ocupat: boolean){
+    constructor(id: string, name: string, tipus: TipusRecurs, edifici: string, ocupat: boolean){
         this.id = id;
         this.name = name;
         this.tipus = tipus;
@@ -27,7 +27,7 @@ export class Recurs {
         return this.tipus;
     }
 
-    public getEdifici(): number {
+    public getEdifici(): string {
         return this.edifici;
     }
 }

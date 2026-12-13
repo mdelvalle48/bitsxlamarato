@@ -1,10 +1,12 @@
 import { Activitat } from "./Activitat";
 import { ActivitatVisita } from "./ActivitatVisitat";
+import { Protocol } from "./Protocol";
 import { Requisit } from "./Requisit";
 
 export class Visita {
 
     private id: number;
+    private protocolAssociat: Protocol;
     private name: string;
     private descripcio: string;
     private activitatsAssociades: ActivitatVisita [];
@@ -12,8 +14,9 @@ export class Visita {
     private diaMin: number;
     private diaMax: number;
 
-    constructor(id: number, name: string, descripcio: string, activitatsAssociades: ActivitatVisita [], requisits: Requisit [],  diaMin: number, diaMax: number){
+    constructor(id: number, protocolAssociat: Protocol, name: string, descripcio: string, activitatsAssociades: ActivitatVisita [], requisits: Requisit [],  diaMin: number, diaMax: number){
         this.id = id;
+        this.protocolAssociat = protocolAssociat; 
         this.name = name;
         this.descripcio = descripcio;
         this.activitatsAssociades = activitatsAssociades;
@@ -24,6 +27,10 @@ export class Visita {
 
     public getId(): number {
         return this.id;
+    }
+
+    public getProtocolAssociat(): Protocol {
+        return this.protocolAssociat;
     }
 
     public getName(): string {

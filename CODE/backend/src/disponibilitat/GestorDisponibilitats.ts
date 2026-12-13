@@ -2,6 +2,7 @@ import { Especialista } from "../domain/Especialista";
 import { Pacient } from "../domain/Pacient";
 import { Usuari } from "../domain/Usuari";
 import { FranjaHoraria } from "./FranjaHoraria";
+import { EstatFranja } from "./EstatFranja";
 
 export interface EstadistiquesMatriuDisponibilitat {
     totalPacients: number;

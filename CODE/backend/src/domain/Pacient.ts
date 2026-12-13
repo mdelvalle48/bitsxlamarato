@@ -1,21 +1,23 @@
 import { Usuari } from "./Usuari";
 import { Protocol } from "./Protocol";
+import { ResultatActivitat } from "./ResultatActivitat";
 
 export class Pacient extends Usuari {
-    
-    private numHistorial: string;
-    private protocol: Protocol;
+      
+    private protocol: Protocol; //protocol al que está assocait. per a la demo només 1, encara que no escali, que per a tal seria Protocol []
     private acceptaTau: boolean;
     private elegibleTau: boolean;
 
-    constructor(id: number, name: string, email: string, numHistorial: string, protocol: Protocol){
-        super(id, name, email);
-        this.numHistorial = numHistorial;
-        this.protocol = protocol;
-    }
+    private historial: ResultatActivitat [];
 
-    public getNumHistorial(): string {
-        return this.numHistorial;
+    constructor(id: number, name: string, email: string, protocol: Protocol,
+        acceptaTau: boolean, elegibleTau: boolean, historial: ResultatActivitat []){
+
+        super(id, name, email);
+        this.protocol = protocol;
+        this.acceptaTau = acceptaTau;
+        this.elegibleTau = elegibleTau;
+        this.historial = historial;
     }
 
     public getProtocol(): Protocol {
