@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test de Disponibilitats · FranjaHoraria & Matriu Dispersa</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-2: #0b1220;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --patient: #22c55e;
+      --specialist: #a855f7;
+      --inter: #f59e0b;
+      --danger: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    header {
+      padding: 20px 28px;
+      border-bottom: 1px solid var(--border);
+      background: #111827;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header h1 { margin: 0; font-size: 1.25rem; }
+    header p { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    main {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 24px;
+      display: grid;
+      gap: 20px;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+    .stat-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .stat-card .label { color: var(--muted); font-size: 0.8rem; }
+    .stat-card .value { font-size: 1.5rem; font-weight: 700; margin-top: 4px; color: var(--accent); }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .card h2 {
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .badge.patient { background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.4); }
+    .badge.specialist { background: rgba(168, 85, 247, 0.16); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.4); }
+    .badge.inter { background: rgba(245, 158, 11, 0.16); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.4); }
+    form { display: grid; gap: 10px; }
+    .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+    label { display: grid; gap: 4px; font-size: 0.82rem; color: var(--muted); }
+    input, select, button {
+      font: inherit;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+    }
+    button {
+      cursor: pointer;
+      font-weight: 600;
+      background: #0284c7;
+      border-color: #0ea5e9;
+      color: white;
+      transition: opacity 0.15s;
+    }
+    button:hover { opacity: 0.9; }
+    button.secondary { background: transparent; border-color: var(--border); color: var(--text); }
+    button.danger { background: rgba(239, 68, 68, 0.18); border-color: rgba(239, 68, 68, 0.5); color: #fca5a5; }
+    .slot-list { display: grid; gap: 8px; }
+    .user-group {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .user-group-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .slots { display: flex; flex-wrap: wrap; gap: 8px; }
+    .slot-pill {
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      background: #172554;
+      border: 1px solid #1d4ed8;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .slot-pill.inter-pill {
+      background: rgba(245, 158, 11, 0.12);
+      border-color: rgba(245, 158, 11, 0.45);
+      width: 100%;
+      justify-content: space-between;
+    }
+    .empty { color: var(--muted); font-size: 0.9rem; font-style: italic; }
+    .error-msg {
+      background: rgba(239, 68, 68, 0.15);
+      border: 1px solid rgba(239, 68, 68, 0.5);
+      color: #fecaca;
+      padding: 10px 14px;
+      border-radius: 8px;
+      display: none;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: var(--panel-2); color: var(--muted); }
+    .sparse-empty { color: #64748b; font-style: italic; }
+    .table-wrap { overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Simulador de Disponibilitats · FranjaHoraria</h1>
+      <p>Prueba el mapa de pacientes, el mapa de especialistas y la matriz dispersa de intersecciones usando las clases TypeScript reales.</p>
+    </div>
+    <div class="actions">
+      <button type="button" class="secondary" onclick="cargarEjemplo()">Cargar ejemplo</button>
+      <button type="button" class="danger" onclick="resetearTodo()">Limpiar todo</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="errorBox" class="error-msg"></div>
+
+    <section class="stats" id="stats"></section>
+
+    <section class="grid-2">
+      <div class="card">
+        <h2>1. Crear Paciente o Especialista</h2>
+        <form onsubmit="crearUsuario(event)">
+          <div class="row">
+            <label>
+              Nombre
+              <input id="nuevoNombre" type="text" placeholder="Ej. Laura" required />
+            </label>
+            <label>
+              Tipo
+              <select id="nuevoRol">
+                <option value="pacient">Paciente</option>
+                <option value="especialista">Especialista</option>
+              </select>
+            </label>
+          </div>
+          <button type="submit">Añadir usuario</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>2. Añadir o Recortar Disponibilidad</h2>
+        <form onsubmit="modificarDisponibilitat(event)">
+          <div class="row">
+            <label>
+              Usuario
+              <select id="selectUsuario" required></select>
+            </label>
+            <label>
+              Fecha
+              <input id="fecha" type="date" value="2026-12-15" required />
+            </label>
+          </div>
+          <div class="row">
+            <label>
+              Hora inicio
+              <input id="horaInici" type="time" value="09:00" required />
+            </label>
+            <label>
+              Hora fin
+              <input id="horaFi" type="time" value="11:30" required />
+            </label>
+            <label>
+              Duración mín. filtro (min)
+              <input id="duradaMinima" type="number" min="0" step="5" value="0" onchange="cargarEstado()" />
+            </label>
+          </div>
+          <div class="row">
+            <button type="submit" data-mode="add">+ Añadir franja</button>
+            <button type="button" class="danger" onclick="eliminarIntervalo()">- Eliminar / recortar franja</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="card">
+        <h2>Mapa de Pacientes <span class="badge patient">Map&lt;Pacient, FranjaHoraria[]&gt;</span></h2>
+        <div id="mapaPacients" class="slot-list"></div>
+      </div>
+
+      <div class="card">
+        <h2>Mapa de Especialistas <span class="badge specialist">Map&lt;Especialista, FranjaHoraria[]&gt;</span></h2>
+        <div id="mapaEspecialistes" class="slot-list"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Lista de Franjas Horarias Resultantes (Intersecciones) <span class="badge inter">FranjaHoraria[]</span></h2>
+      <div id="listaInterseccions" class="slot-list"></div>
+    </section>
+
+    <section class="card">
+      <h2>Matriz Dispersa (Pacient × Especialista)</h2>
+      <p style="margin-top:0;color:var(--muted);font-size:0.85rem;">
+        Las celdas marcadas como <em>no almacenada</em> no ocupan espacio en la matriz en memoria.
+      </p>
+      <div class="table-wrap" id="matriuTaula"></div>
+    </section>
+  </main>
+
+  <script>
+    function showError(msg) {
+      const box = document.getElementById("errorBox");
+      if (!msg) {
+        box.style.display = "none";
+        box.textContent = "";
+        return;
+      }
+      box.style.display = "block";
+      box.textContent = msg;
+    }
+
+    function fmtHora(iso) {
+      const d = new Date(iso);
+      return d.toLocaleString("es-ES", {
+        day: "2-digit",
+        month: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+      });
+    }
+
+    function getRangoISO() {
+      const fecha = document.getElementById("fecha").value;
+      const hi = document.getElementById("horaInici").value;
+      const hf = document.getElementById("horaFi").value;
+      return {
+        inici: new Date(`${fecha}T${hi}:00`).toISOString(),
+        fi: new Date(`${fecha}T${hf}:00`).toISOString(),
+      };
+    }
+
+    async function api(url, options = {}) {
+      showError("");
+      const res = await fetch(url, {
+        headers: { "Content-Type": "application/json" },
+        ...options,
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        throw new Error(data.error || "Error en la petición");
+      }
+      return data;
+    }
+
+    async function cargarEstado() {
+      try {
+        const min = Number(document.getElementById("duradaMinima").value || 0);
+        const data = await api(`/api/estat?duradaMinima=${encodeURIComponent(min)}`);
+        render(data);
+      } catch (err) {
+        showError(err.message);
+      }
+    }
+
+    async function crearUsuario(event) {
+      event.preventDefault();
+      try {
+        const nom = document.getElementById("nuevoNombre").value.trim();
+        const rol = document.getElementById("nuevoRol").value;
+        await api("/api/usuari", {
+          method: "POST",
+          body: JSON.stringify({ nom, rol }),
+        });
+        document.getElementById("nuevoNombre").value = "";
+        await cargarEstado();
+      } catch (err) {
+        showError(err.message);
+      }
+    }
+
+    async function modificarDisponibilitat(event) {
+      event.preventDefault();
+      try {
+        const usuariId = Number(document.getElementById("selectUsuario").value);
+        const { inici, fi } = getRangoISO();
+        await api("/api/disponibilitat", {
+          method: "POST",
+          body: JSON.stringify({ usuariId, inici, fi }),
+        });
+        await cargarEstado();
+      } catch (err) {
+        showError(err.message);
+      }
+    }
+
+    async function eliminarIntervalo() {
+      try {
+        const usuariId = Number(document.getElementById("selectUsuario").value);
+        const { inici, fi } = getRangoISO();
+        await api("/api/disponibilitat", {
+          method: "DELETE",
+          body: JSON.stringify({ usuariId, inici, fi }),
+        });
+        await cargarEstado();
+      } catch (err) {
+        showError(err.message);
+      }
+    }
+
+    async function cargarEjemplo() {
+      try {
+        await api("/api/exemple", { method: "POST" });
+        await cargarEstado();
+      } catch (err) {
+        showError(err.message);
+      }
+    }
+
+    async function resetearTodo() {
+      try {
+        await api("/api/reset", { method: "POST" });
+        await cargarEstado();
+      } catch (err) {
+        showError(err.message);
+      }
+    }
+
+    function render(data) {
+      // Select de usuarios
+      const select = document.getElementById("selectUsuario");
+      const valorActual = select.value;
+      const tots = [
+        ...data.pacients.map((p) => ({ ...p, rolLabel: "Paciente" })),
+        ...data.especialistes.map((e) => ({ ...e, rolLabel: "Especialista" })),
+      ];
+      select.innerHTML = tots.length
+        ? tots.map((u) => `<option value="${u.id}">[${u.rolLabel}] ${u.name} (id: ${u.id})</option>`).join("")
+        : `<option value="">Sin usuarios</option>`;
+      if (valorActual && tots.some((u) => String(u.id) === valorActual)) {
+        select.value = valorActual;
+      }
+
+      // Estadísticas
+      const s = data.estadistiques;
+      document.getElementById("stats").innerHTML = `
+        <div class="stat-card"><div class="label">Pacientes con disp.</div><div class="value">${s.totalPacients}</div></div>
+        <div class="stat-card"><div class="label">Especialistas con disp.</div><div class="value">${s.totalEspecialistes}</div></div>
+        <div class="stat-card"><div class="label">Pares posibles vs guardados</div><div class="value">${s.parellsAmbInterseccio} / ${s.parellsPossibles}</div></div>
+        <div class="stat-card"><div class="label">Franjas intersección</div><div class="value">${s.totalFrangesInterseccio}</div></div>
+        <div class="stat-card"><div class="label">Ahorro de memoria</div><div class="value">${s.estalviEspaiPercentatge}%</div></div>
+      `;
+
+      // Mapa Pacients
+      document.getElementById("mapaPacients").innerHTML = renderMapaUsuaris(data.pacients, "patient");
+      // Mapa Especialistes
+      document.getElementById("mapaEspecialistes").innerHTML = renderMapaUsuaris(data.especialistes, "specialist");
+
+      // Lista plana de FranjaHoraria intersección
+      const interEl = document.getElementById("listaInterseccions");
+      if (!data.interseccions.length) {
+        interEl.innerHTML = `<div class="empty">No hay intersecciones disponibles con los filtros actuales.</div>`;
+      } else {
+        interEl.innerHTML = data.interseccions
+          .map(
+            (f) => `
+            <div class="slot-pill inter-pill">
+              <div>
+                <strong>${fmtHora(f.inici)} → ${fmtHora(f.fi)}</strong>
+                <span style="color:var(--muted)">(${f.duradaMinuts} min)</span>
+              </div>
+              <div>
+                ${f.usuaris
+                  .map(
+                    (u) =>
+                      `<span class="badge ${u.rol === "pacient" ? "patient" : "specialist"}">${u.name}</span>`
+                  )
+                  .join(" ")}
+              </div>
+            </div>`
+          )
+          .join("");
+      }
+
+      // Tabla Matriz Dispersa
+      const taulaEl = document.getElementById("matriuTaula");
+      if (!data.pacients.length || !data.especialistes.length) {
+        taulaEl.innerHTML = `<div class="empty">Añade al menos un paciente y un especialista para ver la matriz.</div>`;
+      } else {
+        const headers = data.especialistes.map((e) => `<th>${e.name} (id ${e.id})</th>`).join("");
+        const rows = data.pacients
+          .map((p) => {
+            const cells = data.especialistes
+              .map((e) => {
+                const franges = data.matriu?.[p.id]?.[e.id];
+                if (!franges || !franges.length) {
+                  return `<td class="sparse-empty">— no almacenada</td>`;
+                }
+                return `<td>${franges
+                  .map((f) => `<div><strong>${fmtHora(f.inici)} - ${fmtHora(f.fi)}</strong> (${f.duradaMinuts}m)</div>`)
+                  .join("")}</td>`;
+              })
+              .join("");
+            return `<tr><th>${p.name} (id ${p.id})</th>${cells}</tr>`;
+          })
+          .join("");
+        taulaEl.innerHTML = `<table><thead><tr><th>Paciente \\ Especialista</th>${headers}</tr></thead><tbody>${rows}</tbody></table>`;
+      }
+    }
+
+    function renderMapaUsuaris(llista, cssClass) {
+      if (!llista.length) {
+        return `<div class="empty">Ningún usuario registrado todavía.</div>`;
+      }
+      return llista
+        .map((u) => {
+          const slotsHtml = u.franges.length
+            ? u.franges
+                .map((f) => `<span class="slot-pill">${fmtHora(f.inici)} → ${fmtHora(f.fi)} (${f.duradaMinuts}m)</span>`)
+                .join("")
+            : `<span class="empty">Sin disponibilidad asignada</span>`;
+          return `
+            <div class="user-group">
+              <div class="user-group-header">
+                <span>${u.name} <small style="color:var(--muted)">(id ${u.id})</small></span>
+                <span class="badge ${cssClass}">${u.franges.length} franjas</span>
+              </div>
+              <div class="slots">${slotsHtml}</div>
+            </div>`;
+        })
+        .join("");
+    }
+
+    cargarEstado();
+  </script>
+</body>
+</html>
