@@ -19,7 +19,7 @@ export const sameDay = (a: Date, b: Date) =>
   a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate()
 
 export function AgendaPanel() {
-  const { session } = useRole()
+  const { session, getAuthHeaders, clearSession } = useRole()
   const [today] = useState(() => new Date())
   const [selected, setSelected] = useState<Date | null>(null)
   const [appointments, setAppointments] = useState<Appointment[]>([])
@@ -35,12 +35,19 @@ export function AgendaPanel() {
     let cancelled = false
     setLoading(true)
 
-    fetch(`/backend-api/estat?rol=pacient&usuariId=${encodeURIComponent(session.usuariId)}`, {
+    fetch('/backend-api/estat', {
+      headers: getAuthHeaders(),
       cache: 'no-store',
     })
-      .then((res) => res.json())
+      .then(async (res) => {
+        if (res.status === 401) {
+          clearSession()
+          return null
+        }
+        return res.json()
+      })
       .then((data) => {
-        if (cancelled) return
+        if (cancelled || !data) return
         const mapped: Appointment[] = (data.cites || []).map((c: BackendCita) => ({
           id: c.id,
           date: new Date(c.inici),
@@ -60,7 +67,7 @@ export function AgendaPanel() {
     return () => {
       cancelled = true
     }
-  }, [session])
+  }, [session, getAuthHeaders, clearSession])
 
   const visible = selected ? appointments.filter((a) => sameDay(a.date, selected)) : appointments
 

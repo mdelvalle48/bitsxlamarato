@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
-import { House, CalendarClock, LogOut, Stethoscope, UserRound } from 'lucide-react'
+import { House, CalendarClock, LogOut, ShieldCheck, Stethoscope, UserRound } from 'lucide-react'
 import { useRole } from '@/components/role-provider'
 
 export function TopBar() {
@@ -15,12 +15,14 @@ export function TopBar() {
   }
 
   const navItems =
-    session.rol === 'pacient'
-      ? [
-          { label: 'Inicio', Icon: House, href: '/' },
-          { label: 'Mi disponibilidad', Icon: CalendarClock, href: '/disponibilitat' },
-        ]
-      : [{ label: 'Mi disponibilidad', Icon: CalendarClock, href: '/disponibilitat' }]
+    session.rol === 'coordinador'
+      ? [{ label: 'Panel Coordinador', Icon: ShieldCheck, href: '/' }]
+      : session.rol === 'pacient'
+        ? [
+            { label: 'Inicio', Icon: House, href: '/' },
+            { label: 'Mi disponibilidad', Icon: CalendarClock, href: '/disponibilitat' },
+          ]
+        : [{ label: 'Mi disponibilidad', Icon: CalendarClock, href: '/disponibilitat' }]
 
   function handleSwitchProfile() {
     clearSession()
@@ -33,7 +35,9 @@ export function TopBar() {
         <nav aria-label="Navegación principal" className="flex items-center gap-2">
           {navItems.map(({ label, Icon, href }) => {
             const active =
-              session.rol === 'especialista' ? pathname === '/disponibilitat' || pathname === '/' : pathname === href
+              session.rol === 'especialista'
+                ? pathname === '/disponibilitat' || pathname === '/'
+                : pathname === href
             return (
               <Link
                 key={label}
@@ -53,16 +57,27 @@ export function TopBar() {
         <div className="flex items-center gap-2">
           <span
             className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold ${
-              session.rol === 'pacient' ? 'bg-mint text-foreground' : 'bg-accent text-accent-foreground'
+              session.rol === 'coordinador'
+                ? 'bg-foreground text-background'
+                : session.rol === 'pacient'
+                  ? 'bg-mint text-foreground'
+                  : 'bg-accent text-accent-foreground'
             }`}
           >
-            {session.rol === 'pacient' ? (
+            {session.rol === 'coordinador' ? (
+              <ShieldCheck className="size-3.5" />
+            ) : session.rol === 'pacient' ? (
               <UserRound className="size-3.5" />
             ) : (
               <Stethoscope className="size-3.5" />
             )}
             <span>
-              {session.rol === 'pacient' ? 'Paciente' : 'Especialista'} · {session.name}
+              {session.rol === 'coordinador'
+                ? 'Coordinador'
+                : session.rol === 'pacient'
+                  ? 'Paciente'
+                  : 'Especialista'}{' '}
+              · {session.name}
             </span>
           </span>
 

@@ -7,6 +7,7 @@ import { AgendaPanel } from '@/components/agenda-panel'
 import { RoleGate } from '@/components/role-gate'
 import { useRole } from '@/components/role-provider'
 import { DisponibilitatPanel } from '@/components/disponibilitat-panel'
+import { CoordinatorPanel } from '@/components/coordinator-panel'
 
 export default function Home() {
   const { session, hydrated } = useRole()
@@ -21,6 +22,13 @@ export default function Home() {
         </main>
       ) : !session ? (
         <RoleGate />
+      ) : session.rol === 'coordinador' ? (
+        <>
+          <TopBar />
+          <main className="relative z-10 flex-1 p-4 md:p-6">
+            <CoordinatorPanel />
+          </main>
+        </>
       ) : session.rol === 'especialista' ? (
         <>
           <TopBar />

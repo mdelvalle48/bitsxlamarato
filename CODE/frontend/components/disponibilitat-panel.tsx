@@ -58,7 +58,7 @@ function formatDateTime(iso: string): string {
 }
 
 export function DisponibilitatPanel() {
-  const { session } = useRole()
+  const { session, getAuthHeaders, clearSession } = useRole()
   const [data, setData] = useState<ScopedEstatResponse | null>(null)
   const [loading, setLoading] = useState(true)
   const [submitting, setSubmitting] = useState(false)
@@ -69,13 +69,20 @@ export function DisponibilitatPanel() {
   const [horaFi, setHoraFi] = useState('11:30')
 
   const fetchState = useCallback(async () => {
-    if (!session) return
+    if (!session || session.rol === 'coordinador') {
+      setLoading(false)
+      return
+    }
     try {
       setError(null)
-      const res = await fetch(
-        `/backend-api/estat?rol=${encodeURIComponent(session.rol)}&usuariId=${encodeURIComponent(session.usuariId)}`,
-        { cache: 'no-store' },
-      )
+      const res = await fetch('/backend-api/estat', {
+        headers: getAuthHeaders(),
+        cache: 'no-store',
+      })
+      if (res.status === 401) {
+        clearSession()
+        return
+      }
       const payload = await res.json()
       if (!res.ok) {
         throw new Error(payload.error || 'No se pudo cargar tu disponibilidad')
@@ -86,7 +93,7 @@ export function DisponibilitatPanel() {
     } finally {
       setLoading(false)
     }
-  }, [session])
+  }, [session, getAuthHeaders, clearSession])
 
   useEffect(() => {
     void fetchState()
@@ -94,6 +101,23 @@ export function DisponibilitatPanel() {
 
   if (!session) {
     return null
+  }
+
+  if (session.rol === 'coordinador') {
+    return (
+      <div className="mx-auto flex w-full max-w-3xl flex-col items-center gap-4 rounded-2xl border border-border bg-card/80 p-8 text-center shadow-sm">
+        <p className="text-sm text-muted-foreground">
+          Como coordinador, gestiona todas las disponibilidades y asignaciones desde el Panel de Coordinador.
+        </p>
+        <Link
+          href="/"
+          className="inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground"
+        >
+          <ArrowLeft className="size-4" />
+          Ir al Panel de Coordinador
+        </Link>
+      </div>
+    )
   }
 
   const isPacient = session.rol === 'pacient'
@@ -110,9 +134,16 @@ export function DisponibilitatPanel() {
       }
       const res = await fetch(url, {
         method,
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          ...getAuthHeaders(),
+        },
         body: JSON.stringify(body),
       })
+      if (res.status === 401) {
+        clearSession()
+        return
+      }
       const payload = await res.json()
       if (!res.ok) {
         throw new Error(payload.error || 'Error al actualizar tu disponibilidad')

@@ -2,19 +2,36 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export TZ="${TZ:-Europe/Madrid}"
+COORDINATOR_PASSCODE="${COORDINATOR_PASSCODE:-COORD2026}"
 BACKEND_OUT="/tmp/bitsxlamarato-backend-out"
-TSC_BIN="$ROOT_DIR/frontend/node_modules/.bin/tsc"
-NEXT_BIN="$ROOT_DIR/frontend/node_modules/.bin/next"
 
-if [[ ! -d "$ROOT_DIR/frontend/node_modules/lucide-react" ]]; then
+NODE_MAJOR="$(node -p "process.versions.node.split('.')[0]")"
+if [[ "$NODE_MAJOR" -lt 20 ]]; then
+  echo "Aviso: Node.js $(node -v) detectado. Next.js 16 requiere Node.js >= 20.9.0." >&2
+fi
+
+if [[ ! -d "$ROOT_DIR/frontend/node_modules/lucide-react" ]] || [[ ! -x "$ROOT_DIR/frontend/node_modules/.bin/next" ]]; then
   echo "Instalando dependencias del frontend..."
   (cd "$ROOT_DIR/frontend" && npm install)
 fi
 
-if [[ ! -x "$TSC_BIN" ]]; then
-  echo "Error: no se encontró tsc en $TSC_BIN" >&2
+if [[ -x "$ROOT_DIR/node_modules/.bin/tsc" ]]; then
+  TSC_BIN="$ROOT_DIR/node_modules/.bin/tsc"
+elif [[ -x "$ROOT_DIR/frontend/node_modules/.bin/tsc" ]]; then
+  TSC_BIN="$ROOT_DIR/frontend/node_modules/.bin/tsc"
+else
+  echo "Error: no se encontró tsc ni en $ROOT_DIR/node_modules/.bin ni en $ROOT_DIR/frontend/node_modules/.bin" >&2
   exit 1
 fi
+
+if [[ -d "$ROOT_DIR/node_modules/@types" ]]; then
+  TYPE_ROOTS="$ROOT_DIR/node_modules/@types"
+else
+  TYPE_ROOTS="$ROOT_DIR/frontend/node_modules/@types"
+fi
+
+NEXT_BIN="$ROOT_DIR/frontend/node_modules/.bin/next"
 if [[ ! -x "$NEXT_BIN" ]]; then
   echo "Error: no se encontró next en $NEXT_BIN" >&2
   exit 1
@@ -70,16 +87,19 @@ rm -rf "$BACKEND_OUT"
 "$TSC_BIN" \
   --strict \
   --strictPropertyInitialization false \
+  --skipLibCheck \
   --esModuleInterop \
-  --typeRoots "$ROOT_DIR/frontend/node_modules/@types" \
+  --moduleResolution node \
+  --types node \
+  --typeRoots "$TYPE_ROOTS" \
   --target ES2022 \
   --module commonjs \
   --outDir "$BACKEND_OUT" \
   "$ROOT_DIR/backend/src/server.ts"
 
-echo "2/3 Arrancando backend en puerto $BACKEND_PORT..."
+echo "2/3 Arrancando backend protegido en puerto $BACKEND_PORT..."
 cd "$ROOT_DIR"
-PORT="$BACKEND_PORT" node "$BACKEND_OUT/server.js" &
+PORT="$BACKEND_PORT" COORDINATOR_PASSCODE="$COORDINATOR_PASSCODE" node "$BACKEND_OUT/server.js" &
 BACKEND_PID=$!
 
 node -e '
@@ -105,7 +125,7 @@ FRONTEND_PID=$!
 
 FRONTEND_URL="http://localhost:$FRONTEND_PORT"
 
-node -e '
+if ! node -e '
   const url = process.argv[1];
   const deadline = Date.now() + 30000;
   async function waitReady() {
@@ -119,12 +139,17 @@ node -e '
     process.exit(1);
   }
   waitReady();
-' "$FRONTEND_URL"
+' "$FRONTEND_URL"; then
+  echo "Error al iniciar el frontend Next.js. Log:" >&2
+  cat /tmp/bitsxlamarato-frontend.log >&2 || true
+  exit 1
+fi
 
 echo "-------------------------------------------------------"
 echo "Web lista en:             $FRONTEND_URL"
 echo "Panel Disponibilidad:     $FRONTEND_URL/disponibilitat"
 echo "Backend API:              http://localhost:$BACKEND_PORT"
+echo "Código Coordinador:       $COORDINATOR_PASSCODE"
 echo "Pulsa Ctrl+C para detener ambos servidores."
 echo "-------------------------------------------------------"
 
